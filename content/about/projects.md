@@ -17,6 +17,17 @@ This page contains a list of student projects I have advised or mentored.
 * [Braden Adams - PathFlow](https://textbooks.cs.ksu.edu/cis598/b-schedule/08-spring2026/#e34)
 * [Cole James - Type Learner](https://textbooks.cs.ksu.edu/cis598/b-schedule/08-spring2026/#e36)
 * [Kasen Fudge - CIS 598 Dashboard](https://textbooks.cs.ksu.edu/cis598/b-schedule/08-spring2026/#e40)
+* [Ezekiel Flippo - PERIMETER](https://textbooks.cs.ksu.edu/cis598/b-schedule/09-fall2026/#e4)
+* [Joshua Kelly - Learning Path Platform Efficiency Enhancements](https://textbooks.cs.ksu.edu/cis598/b-schedule/09-fall2026/#e6)
+* [Eder Martinez - DWL BlackBox](https://textbooks.cs.ksu.edu/cis598/b-schedule/09-fall2026/#e9)
+
+### CIS 642/643 - Software Engineering Projects
+
+* [KS Archive - Betzy Quintana-Pinon, Drake Baus, Connor Ballew](https://textbooks.cs.ksu.edu/cis598/b-schedule/09-fall2026/#e13)
+
+### Honors Projects
+
+* [Makayla Lebruska, Sam Newitt, Supriya Bolla - CaTF: Capture All The Flags](https://textbooks.cs.ksu.edu/cis598/b-schedule/09-fall2026/#e15)
 
 ### ICS Capstone Projects
 
@@ -46,8 +57,8 @@ This page contains a list of student projects I have advised or mentored.
 
 ### CIS 642/643 - Software Engineering Projects
 
-* Agricultural Microworld - a tool for visualizing and simulating agricultural data
-* Kansas Population Trends Visualization - a tool for visualizing population trends in Kansas
+* Agricultural Microworld Simulation - Daniel Cortez, Jackson Seim, Max Casey, Dakota Denton
+* Where Did They Go? - Amala John, Evan Harris, Josh Zrubek
 
 ### ICS Capstone Projects
 
@@ -82,8 +93,8 @@ This page contains a list of student projects I have advised or mentored.
 
 ### CIS 642/643 - Software Engineering Projects
 
-* Cyber Pipeline App - a tool for tracking teachers in the Cyber Pipeline program
-* CS Portal - a dashboard and portal for CS department applications, including the professional program application
+* Cyber Pipeline App - Jake Smith, Patrick Arnold, Devon Hill, Chris Ray
+* CS Portal - Luke Moeller, Joshua Riddle, Ethan Jones
 
 ### ICS Capstone Projects
 
