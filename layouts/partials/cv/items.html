@@ -1,0 +1,13 @@
+{{- /* Filter a data list for one output. Call: partial "cv/items" (dict "items" LIST "out" "web"|"pdf").
+     Drops items with `<out>: false`; for "pdf", a `pdf:` map is merged over the item (PDF-only overrides). */ -}}
+{{- $out := .out }}
+{{- $res := slice }}
+{{- range .items }}
+  {{- $v := index . $out }}
+  {{- if ne $v false }}
+    {{- $item := . }}
+    {{- if and (eq $out "pdf") (reflect.IsMap $v) }}{{ $item = merge . $v }}{{ end }}
+    {{- $res = $res | append $item }}
+  {{- end }}
+{{- end }}
+{{- return $res }}

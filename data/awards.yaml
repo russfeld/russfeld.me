@@ -1,10 +1,14 @@
 # Honors & awards, newest first. Rendered on the CV by {{% cv/awards %}} and on the
 # About page by {{% cv/awards summary="true" %}} (only entries with `summary: true`).
 # `years` is a string, or a list of strings shown one per line. `items` are Markdown bullets.
+# The PDF CV (cvdata.tex) shows one line per award (title + years, no items). `web: false` / `pdf: false`
+# hide an award in that output; `pdf:` can instead be a map of PDF-only replacements (e.g. `title`).
 
 - title: Kevin and Jacquie Elmore Cornerstone Teaching Scholar
   years: 2020 - 2025
   summary: true
+  pdf:
+    title: Kevin and Jacquie Elmore Cornerstone Teaching Scholar (named position)
 
 - title: K-State Computer Science Department Teaching Excellence Award
   years: 2020, 2021, 2022, 2023, 2024
@@ -15,12 +19,16 @@
 - title: K-State College of Engineering Team Award of Excellence
   years: "2021"
   summary: true
+  pdf:
+    title: K-State College of Engineering Team Award of Excellence -- Computational Core team
   items:
     - Recognizes work done as part of a team developing, teaching, and maintaining [Computational Core](https://cs.ksu.edu/academics/computational-core/) courses
 
 - title: Kansas 4-H Distinguished Service Award Recipient
   years: "2013"
   summary: true
+  pdf:
+    title: Kansas 4-H Distinguished Service Award
   items:
     - Recognizes [volunteer work](https://www.k-state.edu/today/announcement/?id=8758) with the Kansas 4-H Program
 
@@ -33,6 +41,8 @@
 - title: Communications & Ag. Education Unclassified Employee of the Year
   years: "2011"
   summary: true
+  pdf:
+    title: Communications & Agricultural Education Unclassified Employee of the Year
 
 - title: K-State ACM Chapter’s Programming Contest
   years:
@@ -40,3 +50,6 @@
     - Fall 2010 - 1st Place
     - Spring 2011 - 2nd Place
     - Fall 2011 - 3rd Place
+  pdf:
+    title: K-State ACM Chapter Programming Contest -- 1st (Fall 2010), 2nd (Fall 2009, Spring 2011), 3rd (Fall 2011)
+    years: 2009 - 2011

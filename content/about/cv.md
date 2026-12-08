@@ -2,6 +2,8 @@
 title: Curriculum Vitae
 showpagemeta: False
 toc: tocbot
+# cvdata = LaTeX macros for the PDF CV (cv/cv.tex), built from data/*.yaml
+outputs: [html, cvdata]
 ---
 
 #### [PDF Version](/assets/files/cv.pdf)
@@ -290,6 +292,16 @@ another engineering faculty member
 ## Grants
 
 {{% cv/grants %}}
+
+## Internal Grants
+
+{{% cv/grants group="internal" %}}
+
+## Grant Proposals
+
+Submitted proposals that were not funded or are pending. Amounts are the K-State share of the request.
+
+{{% cv/grants group="proposals" %}}
 
 ## Peer Reviewed Papers & Posters
 [ORCID: 0000-0001-7236-3933](https://orcid.org/0000-0001-7236-3933)

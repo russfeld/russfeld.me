@@ -1,7 +1,7 @@
 # anatomy.md
 
-> Auto-maintained by OpenWolf. Last scanned: 2026-11-16T19:39:03.593Z
-> Files: 508 tracked | Anatomy hits: 0 | Misses: 0
+> Auto-maintained by OpenWolf. Last scanned: 2026-12-08T02:37:08.626Z
+> Files: 514 tracked | Anatomy hits: 0 | Misses: 0
 
 > Project structure index. Auto-maintained by OpenWolf hooks and daemon.
 > Run `openwolf scan` to generate, or wait for the first Claude Code session.
@@ -13,7 +13,7 @@
 - `.gitmodules` (~59 tok)
 - `config.toml` (~880 tok)
 - `deploy.sh` (~16 tok)
-- `Dockerfile` — Docker container definition (~58 tok)
+- `Dockerfile` — Docker container definition (~250 tok)
 - `LICENSE` — Project license (~100 tok)
 - `russ.feldhausen.me.conf` (~406 tok)
 - `russfeld.me.conf` (~399 tok)
@@ -32,7 +32,7 @@
 
 ## .github/workflows/
 
-- `docker-image.yml` — CI: Docker Image CI (~400 tok)
+- `docker-image.yml` — CI: Docker Image CI (~506 tok)
 
 ## archetypes/
 
@@ -277,10 +277,19 @@
 
 - `index.md` — Declares progresses (~4509 tok)
 
+## cv/
+
+- `install-tex.sh` — Minimal TeX Live for building cv/cv.tex. Shared by .devcontainer/Dockerfile and the site Dockerfile. (~426 tok)
+- `README.md` — Project documentation (~647 tok)
+
 ## data/
 
 - `awards.yaml` — Honors & awards, newest first. Rendered on the CV by {{% cv/awards %}} and on the (~477 tok)
-- `grants.yaml` — Grants, newest first. `slug` links a subpage at content/research/grants/<slug>/ (front matter `grant (~480 tok)
+- `grants.yaml` — Grants and grant proposals, newest first within each group. Rendered by {{% cv/grants %}} on the web (~3265 tok)
+
+## evals/
+
+- `grants-worksheet.md` — Grants worksheet (private, gitignored) (~750 tok)
 
 ## evals/cv_latex/
 
@@ -299,6 +308,7 @@
 ## layouts/about/
 
 - `list.html` (~90 tok)
+- `single.cvdata.tex` (~606 tok)
 - `single.html` (~90 tok)
 
 ## layouts/partials/
@@ -357,6 +367,7 @@
 ## layouts/shortcodes/cv/
 
 - `awards.html` (~176 tok)
+- `grants.html` (~457 tok)
 
 ## layouts/tags/
 
@@ -373,6 +384,7 @@
 ## scripts/
 
 - `bib2json.mjs` — Convert bib/*.bib to data/bib/*.json for Hugo. Run with `npm run bib`. (~822 tok)
+- `build-cv.sh` — Build the PDF CV locally into static/assets/files/cv.pdf (gitignored) so `hugo server` serves it. (~264 tok)
 
 ## static/assets/oldimpress/cis115fall2013/
 

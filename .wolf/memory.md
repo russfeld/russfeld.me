@@ -114,3 +114,30 @@ description: chronological action log per session, consolidated weekly
 | 19:38 | Created evals/cv_latex/cv.tex | — | ~6820 |
 | 19:39 | Edited evals/cv_latex/cv.tex | 2→2 lines | ~25 |
 | 19:39 | Edited evals/cv_latex/cv.tex | inline fix | ~9 |
+| 23:21 | Session end: 11 writes across 2 files (cv.md, cv.tex) | 0 reads | ~8416 tok |
+
+## Session: 2026-12-07 21:35
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+
+## Session: 2026-12-07 21:35
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+
+## Session: 2026-12-07 21:35
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+| 22:12 | Created evals/grants-worksheet.md | — | ~800 |
+| 02:24 | Created cv/install-tex.sh | — | ~426 |
+| 02:29 | Created scripts/build-cv.sh | — | ~164 |
+| 02:29 | Created Dockerfile | — | ~250 |
+| 02:29 | Created .github/workflows/docker-image.yml | — | ~506 |
+| 02:32 | Created data/grants.yaml | — | ~3265 |
+| 02:33 | Created layouts/shortcodes/cv/grants.html | — | ~447 |
+| 02:33 | Edited layouts/shortcodes/cv/grants.html | inline fix | ~31 |
+| 02:33 | Created layouts/about/single.cvdata.tex | — | ~606 |
+| 02:34 | Created scripts/build-cv.sh | — | ~264 |
+| 02:37 | Created cv/README.md | — | ~691 |

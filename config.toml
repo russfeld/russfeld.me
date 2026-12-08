@@ -106,3 +106,13 @@ summarylength = 30
 
 [services.googleAnalytics]
   ID = "G-HDHZ0ZXKQQ"
+
+# PDF CV data: content/about/cv.md also renders cvdata.tex (layouts/about/single.cvdata.tex),
+# which cv/cv.tex \input's. See cv/README.md.
+[mediaTypes."text/x-tex"]
+  suffixes = ["tex"]
+[outputFormats.cvdata]
+  mediaType = "text/x-tex"
+  baseName = "cvdata"
+  isPlainText = true
+  notAlternative = true

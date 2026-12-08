@@ -1,17 +1,27 @@
 {{- /* Grants from data/grants.yaml. Emits Markdown (call as {{% cv/grants %}}) so headings get ids for the toc.
-     summary="true" gives a compact bullet list (About page). */ -}}
+     group="external" (default, funded external grants), "internal" (funded internal grants) or "proposals"
+     (pending/declined). summary="true" gives a compact bullet list of funded external grants (About page). */ -}}
+{{- $cal := `<i class="fas fa-fw fa-calendar-alt"></i>` -}}
 {{- if eq (.Get "summary") "true" }}
-{{ range site.Data.grants -}}
+{{ range partial "cv/grant-list" (dict "out" "web" "group" "external") -}}
 {{- $p := slice }}{{ with .amount }}{{ $p = $p | append . }}{{ end }}{{ with .agency }}{{ $p = $p | append . }}{{ end }}
-* **{{ .title }}{{ with $p }} ({{ delimit . " - " }}){{ end }}** <i class="fas fa-fw fa-calendar-alt"></i> {{ .years }}
+* **{{ .title }}{{ with $p }} ({{ delimit . " - " }}){{ end }}** {{ $cal | safeHTML }} {{ .years }}
 {{ end }}
 {{- else }}
-{{- range site.Data.grants }}
+{{- $group := .Get "group" | default "external" }}
+{{- range partial "cv/grant-list" (dict "out" "web" "group" $group) }}
 {{- $title := .title }}
 {{- with where site.RegularPages "Params.grant" .slug }}{{ $title = printf "[%s](%s)" $title (index . 0).RelPermalink }}{{ end }}
 ### {{ $title }}{{ with .amount }} ({{ . }}){{ end }}
-<i class="fas fa-fw fa-calendar-alt"></i> {{ .years }}
+{{- if eq $group "proposals" }}
+{{ $cal | safeHTML }} Submitted {{ partial "cv/month" .submitted }}; {{ if eq .status "pending" }}Pending{{ else }}Declined{{ with .decided }} {{ partial "cv/month" . }}{{ end }}{{ end }}
 
-{{ .description }}
+{{ .role }}{{ with .pi }} (PI: {{ . }}){{ end }} - {{ .program }}{{ with .lead }}, led by {{ . }}{{ end }}. {{ .description }}
+{{- range partial "cv/revisions" . }} {{ .label }} _{{ .title }}_ ({{ .year }}).{{ end }}
+{{ else }}
+{{ $cal | safeHTML }} {{ .years }}
+
+{{ with .role }}{{ . }}{{ end }}{{ with .pi }} (PI: {{ . }}){{ end }}{{ if .role }} - {{ end }}{{ .description }}
+{{ end }}
 {{ end }}
 {{- end }}

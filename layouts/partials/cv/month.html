@@ -1,0 +1,6 @@
+{{- /* Format a YYYY, YYYY-MM or YYYY-MM-DD date (string or YAML date) as "January 2006" (YYYY stays as is). */ -}}
+{{- $s := substr (printf "%v" .) 0 10 }}
+{{- $res := $s }}
+{{- if eq (len $s) 7 }}{{ $s = printf "%s-01" $s }}{{ end }}
+{{- if ne (len $s) 4 }}{{ $res = time.AsTime $s | time.Format "January 2006" }}{{ end }}
+{{- return $res }}

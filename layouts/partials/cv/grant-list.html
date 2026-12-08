@@ -1,0 +1,11 @@
+{{- /* Grants for one CV group. Call: partial "cv/grant-list" (dict "out" "web"|"pdf" "group" "external"|"internal"|"proposals").
+     external/internal: funded grants of that `type`; proposals: everything not funded (pending or declined). */ -}}
+{{- $res := slice }}
+{{- range partial "cv/items" (dict "items" site.Data.grants "out" .out) }}
+  {{- $funded := eq (.status | default "funded") "funded" }}
+  {{- $type := .type | default "external" }}
+  {{- if or (and $funded (eq $type $.group)) (and (not $funded) (eq $.group "proposals")) }}
+    {{- $res = $res | append . }}
+  {{- end }}
+{{- end }}
+{{- return $res }}

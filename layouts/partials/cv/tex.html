@@ -1,0 +1,20 @@
+{{- /* Convert the Markdown subset used in data files to LaTeX: [text](url), **bold**, _italic_ / *italic*,
+     with all other text escaped. URLs only get # and % escaped (hyperref, inside a macro body). */ -}}
+{{- $s := printf "%v" . }}
+{{- /* Emphasis first (it may wrap a link); an opening _ or * must follow a space, ( or the start, so
+     underscores inside words and URLs are left alone. */}}
+{{- $s = replaceRE `\*\*([^*]+)\*\*` "\x01${1}\x02" $s }}
+{{- $s = replaceRE `(^|[\s(\x01])[_*]([^_*]+)[_*]` "${1}\x03${2}\x04" $s }}
+{{- $s = replaceRE `\[([^\]]+)\]\(([^)\s]+)\)` "\x05${2}\x06${1}\x07" $s }}
+{{- $parts := split $s "\x05" }}
+{{- $out := partial "cv/tex-escape" (index $parts 0) }}
+{{- range after 1 $parts }}
+  {{- $u := split . "\x06" }}
+  {{- $t := split (index $u 1) "\x07" }}
+  {{- $url := replace (replace (index $u 0) "#" `\#`) "%" `\%` }}
+  {{- $out = printf `%s\href{%s}{%s}%s` $out $url (partial "cv/tex-escape" (index $t 0)) (partial "cv/tex-escape" (index $t 1)) }}
+{{- end }}
+{{- range slice (slice "\x01" `\textbf{`) (slice "\x02" "}") (slice "\x03" `\textit{`) (slice "\x04" "}") }}
+  {{- $out = replace $out (index . 0) (index . 1) }}
+{{- end }}
+{{- return $out }}

@@ -1,13 +1,13 @@
 {
   "version": 1,
   "meta": {
-    "lastScanned": "2026-11-16T19:39:03.593Z",
-    "fileCount": 508,
+    "lastScanned": "2026-12-08T02:37:08.626Z",
+    "fileCount": 514,
     "hits": 0,
     "misses": 0,
-    "renderedHash": "53d6538fbd03766fb196d827dc56eefc21a97eb0e1d22bff69acc497ef804725",
-    "storeUpdatedAt": "2026-11-16T19:39:03.609Z",
-    "rootHash": "466cf56d03c7ddd5"
+    "renderedHash": "d88e27c9ac926ef721a76d7662693bfba23a4eb3087371073afb8c3d5025fe90",
+    "storeUpdatedAt": "2026-12-08T02:37:08.640Z",
+    "rootHash": "eeeb8b167352d099"
   },
   "files": {
     ".devcontainer/compose.yml": {
@@ -57,12 +57,12 @@
     },
     ".github/workflows/docker-image.yml": {
       "description": "CI: Docker Image CI",
-      "tokens": 400,
-      "hash": "b9bef40c1de66283",
-      "size": 1397,
-      "mtimeMs": 1790968817492.9224,
-      "updatedAt": "2026-10-02T19:51:03.229Z",
-      "source": "scan"
+      "tokens": 506,
+      "hash": "e9b8935af66141a0",
+      "size": 1770,
+      "mtimeMs": 1796696987269.2598,
+      "updatedAt": "2026-12-08T02:29:47.345Z",
+      "source": "hook"
     },
     ".gitignore": {
       "description": "Git ignore rules",
@@ -1020,12 +1020,12 @@
     },
     "Dockerfile": {
       "description": "Docker container definition",
-      "tokens": 58,
-      "hash": "29d7b7dc1ac1531f",
-      "size": 217,
-      "mtimeMs": 1790968817492.9224,
-      "updatedAt": "2026-10-02T19:51:03.260Z",
-      "source": "scan"
+      "tokens": 250,
+      "hash": "7d738d43b7e098ca",
+      "size": 934,
+      "mtimeMs": 1796696967812.3467,
+      "updatedAt": "2026-12-08T02:29:27.901Z",
+      "source": "hook"
     },
     "layouts/_default/baseof.html": {
       "description": "",
@@ -4584,12 +4584,12 @@
       "source": "hook"
     },
     "data/grants.yaml": {
-      "description": "Grants, newest first. `slug` links a subpage at content/research/grants/<slug>/ (front matter `grant",
-      "tokens": 480,
-      "hash": "41cda3bc1c46ac41",
-      "size": 1679,
-      "mtimeMs": 1791830659321.712,
-      "updatedAt": "2026-10-12T18:44:19.415Z",
+      "description": "Grants and grant proposals, newest first within each group. Rendered by {{% cv/grants %}} on the web",
+      "tokens": 3265,
+      "hash": "ff8a1a035d08150a",
+      "size": 11427,
+      "mtimeMs": 1796697130315.9417,
+      "updatedAt": "2026-12-08T02:32:10.392Z",
       "source": "hook"
     },
     "data/awards.yaml": {
@@ -4617,6 +4617,60 @@
       "size": 25557,
       "mtimeMs": 1794857943519.6912,
       "updatedAt": "2026-11-16T19:39:03.593Z",
+      "source": "hook"
+    },
+    "evals/grants-worksheet.md": {
+      "description": "Grants worksheet (private, gitignored)",
+      "tokens": 750,
+      "hash": "d03e610bd1c9b131",
+      "size": 2998,
+      "mtimeMs": 1796681523962.2478,
+      "updatedAt": "2026-12-07T22:12:04.044Z",
+      "source": "hook"
+    },
+    "cv/install-tex.sh": {
+      "description": "Minimal TeX Live for building cv/cv.tex. Shared by .devcontainer/Dockerfile and the site Dockerfile.",
+      "tokens": 426,
+      "hash": "9000a27281621e5e",
+      "size": 1596,
+      "mtimeMs": 1796696685744.1309,
+      "updatedAt": "2026-12-08T02:24:45.831Z",
+      "source": "hook"
+    },
+    "scripts/build-cv.sh": {
+      "description": "Build the PDF CV locally into static/assets/files/cv.pdf (gitignored) so `hugo server` serves it.",
+      "tokens": 264,
+      "hash": "0e47093f547e1642",
+      "size": 989,
+      "mtimeMs": 1796697274109.623,
+      "updatedAt": "2026-12-08T02:34:34.198Z",
+      "source": "hook"
+    },
+    "layouts/shortcodes/cv/grants.html": {
+      "description": "",
+      "tokens": 457,
+      "hash": "0dab792ad813a60f",
+      "size": 1711,
+      "mtimeMs": 1796697203424.0913,
+      "updatedAt": "2026-12-08T02:33:23.497Z",
+      "source": "hook"
+    },
+    "layouts/about/single.cvdata.tex": {
+      "description": "",
+      "tokens": 606,
+      "hash": "2df1e081aa8ce784",
+      "size": 2270,
+      "mtimeMs": 1796697220579.6665,
+      "updatedAt": "2026-12-08T02:33:40.651Z",
+      "source": "hook"
+    },
+    "cv/README.md": {
+      "description": "Project documentation",
+      "tokens": 647,
+      "hash": "6620d8346f3def3c",
+      "size": 2588,
+      "mtimeMs": 1796697428517.6536,
+      "updatedAt": "2026-12-08T02:37:08.626Z",
       "source": "hook"
     }
   },

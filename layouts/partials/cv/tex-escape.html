@@ -1,0 +1,9 @@
+{{- /* Escape LaTeX special characters in plain text. Leaves the \x01-\x04 emphasis sentinels from cv/tex alone. */ -}}
+{{- $s := replace . `\` "\x10" }}
+{{- $s = replace $s "{" `\{` }}
+{{- $s = replace $s "}" `\}` }}
+{{- $s = replace $s "\x10" `\textbackslash{}` }}
+{{- range slice "&" "%" "$" "#" "_" }}{{ $s = replace $s . (printf `\%s` .) }}{{ end }}
+{{- $s = replace $s "~" `\~{}` }}
+{{- $s = replace $s "^" `\^{}` }}
+{{- return $s }}

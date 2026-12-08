@@ -1,8 +1,9 @@
 services:
   website:
     build: 
-      context: .
-      dockerfile: Dockerfile
+      # Repo root, so the image can run cv/install-tex.sh (Dockerfile.dockerignore limits what is sent)
+      context: ..
+      dockerfile: .devcontainer/Dockerfile
 
     volumes:
       - ../..:/workspaces:cached

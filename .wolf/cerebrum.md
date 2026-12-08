@@ -29,8 +29,12 @@ budget_tokens: 2000
 - [2026-10-10] Before bulk-optimizing images, separate inline slide images from downloadable/print files (href targets, openhouse/files print templates). I resized 14000px print templates by mistake and had to restore them.
 - [2026-10-12] Never `pkill -f <pattern>` where the pattern appears in your own command line: it kills the running command (exit 144). Kill by PID or exact process name.
 - [2026-10-12] Before deleting layout files as "unreferenced", rely on a build (missing partials error at render time); grep-based reference checks missed nested calls (post-comment, posts-list).
-- [2026-10-12] Some content files use CRLF line endings. Edit them byte-wise (or with sed) so endings are preserved; Python text-mode read/write silently converts to LF and rewrites the whole file in the diff.
+- [2026-10-12] Some content files (and .gitignore) use CRLF line endings; run `file` before editing any existing file. Edit them byte-wise (or with sed) so endings are preserved; Python text-mode read/write silently converts to LF and rewrites the whole file in the diff.
 - [2026-10-12] In .bib files write percent signs as `\%`: a bare `%` starts a LaTeX comment and the parser silently drops the rest of the value. Separate authors with ` and `, never commas (some ASEE exports use commas).
+
+- [2026-12-08] Hugo templates: never pipe into `replace` (`x | replace "a" "b"` passes x as the NEW argument, silently producing empty strings); call `replace $s "a" "b"` explicitly. Partials can only `return` once, at the end (not inside if/range).
+- [2026-12-08] Testing the minimal TeX install with /usr/bin on PATH is not clean: system mktextfm/mf silently fill in missing fonts. Set MKTEXTFM=0 MKTEXPK=0 (and check `pdffonts` for Type 3) to simulate the Docker image.
+- [2026-12-08] Don't `git rm --cached` / stage anything while the user's staged commit is pending on the current branch; leave new work unstaged until they commit.
 
 ## Decision Log
 
@@ -45,3 +49,4 @@ budget_tokens: 2000
 - [2026-11-14] Awards moved to `data/awards.yaml` (`cv/awards` shortcode). About page (`content/about/_index.md`) pulls grants (`cv/grants summary="true"`, uses `agency`), awards (`summary: true` entries) and papers with bib field `selected = {true}`; education/work/teaching/curriculum there stay hand-synced yearly. Eval PDFs/tex live in gitignored `/evals`; private follow-ups in `evals/cv-followups.md`.
 - [2026-11-16] CV sync: LaTeX CV stays manual in a separate Overleaf project (local working copy in gitignored evals/cv_latex/, backup cv.orig.tex). It now reads papers.bib (copy of bib/papers.bib) via a biber sourcemap: cvsection=other -> keyword cvother; acceptance/award -> addendum. Full CV, teaching-first (Courses tables, Curriculum & Program Development, Student Mentoring). No TEVAL numbers on either CV. PDF keeps a brief Computer Support Specialist entry and drops Personal Consulting (website keeps both).
 - [2026-11-16] KRIATE funder is shown publicly as "Private Donor" only (never name the foundation). AI Education grant is $886,922, 2026 - 2029.
+- [2026-12-07] PDF CV moves into the repo: Hugo generates `cvdata.tex` macros from YAML, a hand-written `cv/cv.tex` holds prose and section order, minimal TL2025 via a shared `cv/install-tex.sh` (devcontainer + Docker stage), PDF built in CI only (not committed) at /assets/files/cv.pdf, a LaTeX failure blocks deploy, "Last updated" = last git commit touching CV data. List-like CV sections (incl. talks/presentations, replacing the talks.bib idea) move to YAML with per-item `web`/`pdf` flags; unfunded proposals are shown on both. Overleaf retired. Plan: ~/.claude/plans/cv-pdf-in-repo.md.

@@ -1,5 +1,7 @@
 # Hugo default output directory
 /public
+# Built by scripts/build-cv.sh (CI builds it in the Dockerfile)
+/static/assets/files/cv.pdf
 /evals
 
 ## OS Files
