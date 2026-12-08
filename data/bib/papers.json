@@ -1,6 +1,6 @@
 [
   {
-    "key": "10.1145/newpaper",
+    "key": "10.1145/3857222.3860260",
     "type": "inproceedings",
     "cvsection": "peer",
     "authors": [
@@ -31,8 +31,9 @@
     "year": 2027,
     "month": 2,
     "monthname": "February",
+    "doi": "10.1145/3857222.3860260",
     "note": "Accepted for Publication",
-    "bibtex": "@inproceedings{10.1145/newpaper,\n    author = {Bean, Nathan H. and Weese, Joshua Levi and Feldhausen, Russell},\n    title = {Reconsidering the Primacy of Programming in Computer Science Education},\n    year = {2027},\n    month = {February},\n    publisher = {Association for Computing Machinery},\n    address = {New York, NY, USA},\n    booktitle = {Proceedings of the 58th ACM Technical Symposium on Computer Science Education V.2},\n    series = {SIGCSE TS 2027},\n\tnote = {Accepted for Publication}\n}"
+    "bibtex": "@inproceedings{10.1145/3857222.3860260,\n    author = {Bean, Nathan H. and Weese, Joshua Levi and Feldhausen, Russell},\n    title = {Reconsidering the Primacy of Programming in Computer Science Education},\n    year = {2027},\n    month = {February},\n    publisher = {Association for Computing Machinery},\n    address = {New York, NY, USA},\n    booktitle = {Proceedings of the 58th ACM Technical Symposium on Computer Science Education V.2},\n    series = {SIGCSE TS 2027},\n    doi = {10.1145/3857222.3860260},\n\tnote = {Accepted for Publication}\n}"
   },
   {
     "key": "10.4324/9781003543503-45",
