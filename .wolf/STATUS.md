@@ -5,46 +5,36 @@ budget_tokens: 1000
 # STATUS — russfeld.me
 
 > Single source of truth for resuming work. Read this FIRST when starting a session.
-> Last updated: 2026-11-14
+> Last updated: 2026-12-08
 
 Approved plan (read for phase details): `~/.claude/plans/hi-claude-review-the-hashed-stearns.md`
 Phases: 0 URL baseline ✅ · 1 lean theme ✅ · 2 data-driven CV + Research ✅ (talks pending) · 3 recipe cleanup ✅ · 4 archive ✅
 
-## ✅ Done (all merged to `master`; HEAD `724de6f`, PR #17)
+## ✅ Done (all merged to `master`; HEAD `653a57c`, PR #19)
 
-- **Live:** russfeld.me and archive.russfeld.me now serve the new sites (cutover done by the user before 2026-11-14).
-- **Phases 0/1/3/4 (PRs #13–15):** URL baseline + `scripts/check-urls.sh`; archive repo with 301s; theme vendored in `layouts/`; recipes use flat `image` + JSON-LD.
-- **Phase 2 (PR #16):** `bib/papers.bib` → `npm run bib` → `data/bib/papers.json`; `cite.html`; shortcodes `cv/bib`, `cv/grants`; `/research/` + opt-in subpages (`bibkey:`/`grant:`).
-- **Eval review (PR #17):** read annual evals 2013–2025 and synced the CV:
-  - `data/awards.yaml` + `cv/awards` shortcode
-  - `grants.yaml` gained `agency`, AI Education ($899,663, 2025–2029) and CS4KS ×3 (2022 $471,656 / 2023 $748K / 2024 $685,466)
-  - About page (`content/about/_index.md`) pulls grants, awards (`summary: true`) and bib entries with `selected = {true}`; its education/work/teaching/curriculum lists stay hand-synced yearly
-  - CV text updates: Ph.D. expected 2027 + RPE, service, outreach, presentations, professional development
+- **Live:** russfeld.me and archive.russfeld.me serve the new sites.
+- **Phases 0–4** of the redesign plan (PRs #13–17): see `~/.claude/plans/hi-claude-review-the-hashed-stearns.md`.
+- **PR #18:** student projects for 2024–2026. **PR #19:** CV typo fixes, Student Mentoring, grouped service, AI Education grant.
 
-## 🚀 Next quest: Student projects review
+## 🔧 In progress (2026-12-08)
 
-- **Files:** `content/about/projects.md` (check line endings; edit byte-wise if CRLF). The page has years 2016–2023 only.
-- **Source:** gitignored `evals/cv-followups.md` ("Student mentoring" section), plus `evals/eval2024.tex` and `eval2025.tex` for the full 2024–2025 lists:
-  - CIS 598 projects (12 in 2024, 13 in 2025)
-  - ICS capstones (2 in 2024, 7 in 2025)
-  - CIS 642/643 teams
-  - graduate work: Friday James, Joshua Barron
-- **Work:** add 2024 and 2025 sections in the existing format (2023 links go to `textbooks.cs.ksu.edu/cis598/b-schedule/...#N`; check whether 2024/2025 schedule pages exist). Fill gaps for 2018–2021 from the follow-ups list where they're missing.
-- **Acceptance:** the build has no errors; `check-urls.sh` passes; the user approves the list before edits (they asked to review lists first).
-- **Open decisions:**
-  - whether to include student names for the 642/643 and ICS teams (the evals give project names only)
-  - whether the CIS 598 link anchors are still valid
+- **Branch `fall2026-projects`** (staged, not committed): Fall 2026 projects, 642/643 names, SIGCSE 2027 DOI. The user commits this first.
+- **PDF CV build, Phases 0–2 done, unstaged in the same working tree.** After the user commits the above, `git switch -c cv-pdf` carries it over.
+  - Files: `cv/` (cv.tex, install-tex.sh, README.md), `scripts/build-cv.sh`, Dockerfile, workflow, `.devcontainer/*`, `.gitignore`, `config.toml`, `layouts/about/single.cvdata.tex`, `layouts/partials/cv/*`, `layouts/shortcodes/cv/grants.html`, `data/grants.yaml`, `data/awards.yaml`, `content/about/cv.md`.
+  - Removing the committed `static/assets/files/cv.pdf` (`git rm --cached`) is still to do on the new branch.
+  - Unverified: the Docker build (the PR check runs it) and a devcontainer rebuild.
+- **Plan:** `~/.claude/plans/cv-pdf-in-repo.md`. Next is Phase 3 (list sections to YAML: service, professional development, presentations and talks, courses, education).
+- The grants worksheet (`evals/grants-worksheet.md`) is complete and entered into `data/grants.yaml`.
 
-## Later / blocked
+## Later
 
-- **Projects page follow-ups:** CIS 642/643 team names for 2024–2025 (user checking email); Fall 2026 CIS 598 projects once `09-fall2026` is posted. Tracked in `evals/cv-followups.md`.
-
-- **Talks (rest of Phase 2):** blocked on the user's talks `.bib`. Then: a talk variant of `cite.html`; replace the CV "Invited Talks" and "Selected Presentations" sections; move `content/talks/*` → `content/research/talks/<slug>/` with aliases. The user still needs to decide:
-  - one talks bib or two
-  - custom fields for slide/video links
-  - whether the Talks menu item stays
-- **Deferred (in `evals/cv-followups.md`):** a list of unfunded grant proposals (whether to add a "Submitted Proposals" section); the 2014 CDER book chapter (the user is checking whether it was published).
-- **Other:** placeholder bib key `10.1145/newpaper`; draft subpages `content/research/papers/building-the-cyber-pipeline/` and `content/research/grants/kriate/` still need to be filled in or deleted; archive is missing two videos; curl-check the 301s on the live domain.
+- **Projects page:** names for older CIS 642/643 teams (the user is still collecting them).
+- **SIGCSE 2027 paper:** after mid-February 2027, replace the entry with the final ACM citation (reminder in `evals/cv-followups.md`).
+- **Other:**
+  - draft subpages `content/research/papers/building-the-cyber-pipeline/` and `content/research/grants/kriate/` need filling or deleting
+  - the archive is missing two videos
+  - the 301s on the live domain still need a curl check
+- **Resolved:** the CDER 2014 chapter was never published, so it stays off the CV.
 
 ## Context
 
@@ -52,6 +42,8 @@ Phases: 0 URL baseline ✅ · 1 lean theme ✅ · 2 data-driven CV + Research �
 - **Private data:** `/evals` (eval PDFs/tex, follow-ups) is gitignored and never goes in the repo; don't publish student comments.
 - **Quirks:**
   - `cv.md` and `_index.md` use CRLF line endings: edit with Python `newline=''`
+  - Overleaf is retired. `evals/cv_latex/` is the last local copy of the LaTeX CV until the plan moves it into `cv/`
+  - The TeX in the current container was apt-installed by hand (not in the devcontainer), so it's gone after a rebuild
   - in .bib, escape `%` as `\%` and separate authors with ` and `
 - **Tools:** non-extended Hugo, Node 24, no `gh`.
 

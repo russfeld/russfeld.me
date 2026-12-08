@@ -1,0 +1,10 @@
+{{- /* Resubmission links for a grant proposal, as a list of {label, title, year}: "Revised from" the proposal
+     named in `follows`, and "Revised as" any proposal whose `follows` names this one. */ -}}
+{{- $res := slice }}
+{{- with .follows }}{{ with index (where site.Data.grants "slug" .) 0 }}
+  {{- $res = $res | append (dict "label" "Revised from" "title" .title "year" (substr (printf "%v" .submitted) 0 4)) }}
+{{- end }}{{ end }}
+{{- range where site.Data.grants "follows" .slug }}
+  {{- $res = $res | append (dict "label" "Revised as" "title" .title "year" (substr (printf "%v" .submitted) 0 4)) }}
+{{- end }}
+{{- return $res }}

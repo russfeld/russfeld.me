@@ -1,49 +1,248 @@
-# Grants, newest first. `slug` links a subpage at content/research/grants/<slug>/ (front matter `grant: <slug>`).
-# `description` is Markdown. `agency` is the short funder name shown on the About page summary.
+# Grants and grant proposals, newest first within each group. Rendered by {{% cv/grants %}} on the website
+# and by the cvdata.tex output (layouts/about/single.cvdata.tex) for the PDF CV.
+#
+# `slug` links a subpage at content/research/grants/<slug>/ (front matter `grant: <slug>`).
+# `type`: external (default) or internal. `status`: funded (default), pending or declined.
+# `agency` is the short funder name (About page summary). `role` is shown before the description.
+# `description` is Markdown. Proposals also use `pi`, `program`, `number`, `lead`, `submitted`, `decided`
+# (YYYY, YYYY-MM or YYYY-MM-DD) and `follows: <slug>` for a resubmission of an earlier proposal.
+# `web: false` / `pdf: false` hide an item in that output; `pdf:` can instead be a map of fields that
+# replace the regular ones in the PDF only (e.g. a longer agency name or a shorter description).
+
+# --- External grants (funded) -------------------------------------------------------------------
 
 - slug: ai-education
   title: Strengthening American Competitiveness with AI Education
   amount: "$886,922"
   agency: U.S. Dept. of Education
   years: 2026 - 2029
-  description: Co-PI - Subaward from Wright State University on a U.S. Department of Education grant to develop curricular materials for teaching AI, data science, and computer science at all levels and provide professional development for K-12 teachers.
+  role: Co-PI
+  description: Subaward from Wright State University on a U.S. Department of Education grant to develop curricular materials for teaching AI, data science, and computer science at all levels and provide professional development for K-12 teachers.
+  pdf:
+    agency: U.S. Department of Education (subaward from Wright State University)
+    description: Curricular materials for teaching AI, data science, and CS at all levels, and professional development for K-12 teachers
 
 - slug: bpc-dp
   title: "BPC-DP: Broadening Participation of Underrepresented Groups Through the Computational Core Initiative"
   amount: "$299,998"
   agency: NSF
   years: 2022 - 2025
-  description: Co-PI - National Science Foundation grant to support developing curricula and teaching interventions targeted at rural students and other underrepresented groups.
+  role: Co-PI
+  pi: Eugene Vasserman
+  number: "2216625"
+  description: National Science Foundation grant to support developing curricula and teaching interventions targeted at rural students and other underrepresented groups.
+  pdf:
+    agency: National Science Foundation
+    description: Curricula and teaching interventions targeted at rural students and other underrepresented groups
 
 - slug: cs4ks-2024
   title: "CS4KS: Maintaining the Cyber Pipeline"
   amount: "$685,466"
   agency: KSDE
   years: 2024 - 2025
-  description: Co-PI - Second renewal of Kansas Department of Education grant to provide training for high school teachers to teach computer science and support for previous cohorts.
+  role: Co-PI
+  description: Second renewal of Kansas Department of Education grant to provide training for high school teachers to teach computer science and support for previous cohorts.
+  pdf:
+    agency: Kansas State Department of Education
+    description: ""
 
 - slug: cs4ks-2023
   title: "CS4KS: Continuing to Expand the Cyber Pipeline Program"
   amount: "$748,000"
   agency: KSDE
   years: 2023 - 2024
-  description: Co-PI - Renewal of Kansas Department of Education grant to provide training for high school teachers to teach computer science, including 10 graduate credit hours and support for previous cohorts.
+  role: Co-PI
+  description: Renewal of Kansas Department of Education grant to provide training for high school teachers to teach computer science, including 10 graduate credit hours and support for previous cohorts.
+  pdf:
+    agency: Kansas State Department of Education
+    description: ""
 
 - slug: cs4ks-2022
   title: "CS4KS: Expanding the Cyber Pipeline Program"
   amount: "$471,656"
   agency: KSDE
   years: 2022 - 2023
-  description: Co-PI - Kansas Department of Education grant to provide training for high school teachers to teach computer science, including 10 graduate credit hours.
+  role: Co-PI
+  description: Kansas Department of Education grant to provide training for high school teachers to teach computer science, including 10 graduate credit hours.
+  pdf:
+    agency: Kansas State Department of Education
+    description: CS4KS grants fund training for high school teachers to teach computer science, including graduate credit hours, and support for previous cohorts
 
 - slug: kriate
   title: "KRIATE: K-State Rural Innovation Academy for Teaching Enrichment"
   amount: "$3,099,030"
   agency: Private Donor
   years: 2022 - 2027
-  description: Co-PI - Private grant to support rural Kansas K-12 teachers who teach computer science.
+  role: Co-PI
+  description: Private grant to support rural Kansas K-12 teachers who teach computer science.
+  pdf:
+    description: Support for rural Kansas K-12 teachers who teach computer science
 
-- slug: ksu-textbook-course-development
-  title: K-State Open/Alternative Textbook & K-State Global Campus Course Development Grants
-  years: 2018 - 2021
-  description: I was part of a team that received internal grant funding to support the initial development of the Computational Core program and the associated online textbooks.
+# --- Internal grants (Kansas State University) ------------------------------------------------
+
+- slug: aif-cs-education-certificate
+  type: internal
+  title: Undergraduate Certificate in Computer Science Education
+  amount: "$122,100"
+  agency: K-State Academic Innovation Fund
+  years: 2024 - 2026
+  role: Co-PI
+  pi: David Allen
+  description: Funding to develop an interdisciplinary undergraduate certificate in Computer Science Education by adapting existing Computational Core courses (CC 110, CC 111, CC 210) and developing new courses in Education (EDCI 365, EDCI 368, EDCI 369).
+
+- slug: sif-building-the-pipeline
+  type: internal
+  title: "Building the Pipeline: Computer Science Teacher Education for a Cyber Land Grant"
+  amount: "$149,403"
+  agency: K-State Strategic Investment Fund
+  years: 2020 - 2023
+  role: Co-PI
+  pi: Scott DeLoach
+  description: Funding for the initial development of the Cyber Pipeline teacher professional development program, preparing high school teachers to teach Computational Core courses at their schools.
+
+- slug: sif-cyber-land-grant
+  type: internal
+  title: Establishing the Foundation for a Cyber Land Grant University
+  amount: "$147,156"
+  agency: K-State Strategic Investment Fund
+  years: 2020 - 2023
+  role: Course Developer
+  pi: Scott DeLoach
+  description: Funding to support a new instructor to develop and teach Computational Core courses, freeing other instructors to continue developing future courses.
+
+- slug: global-campus-2020
+  type: internal
+  title: Development Grant - Undergraduate Certificate in Computer Science (Year 2 of 2)
+  amount: "$87,365"
+  agency: K-State Global Campus
+  years: 2020 - 2021
+  role: Course Developer
+  pi: Scott DeLoach
+  description: Renewal of the prior grant, expanded to include courses for a planned B.S. in Applied Computer Science, which became the Integrated Computer Science degree (CC 315, CC 510, CC 520, CC 535).
+
+- slug: global-campus-2019
+  type: internal
+  title: Development Grant - Undergraduate Certificate in Computer Science (Year 1 of 2)
+  amount: "$84,536"
+  agency: K-State Global Campus
+  years: 2019 - 2020
+  role: Course Developer
+  pi: Scott DeLoach
+  description: Funding to develop online Computational Core courses for the Undergraduate Certificate in Computer Science (CC 110, CC 310, CC 315, CC 410, CC 520, CC 535).
+
+- slug: cads-open-textbook-2019
+  type: internal
+  title: Open/Alternative Textbook Grant
+  amount: "$5,000"
+  agency: K-State Center for the Advancement of Digital Scholarship
+  years: "2019"
+  role: PI
+  description: Funding to develop online textbooks for Computational Core courses under development (CC 210, CC 310, CC 315, CC 410).
+
+# --- Submitted proposals (not funded or pending); amounts are K-State's request -----------------
+
+- slug: trails
+  status: pending
+  title: "Collaborative Research: RET Site: Teachers Researching AI for Instruction, Learning, and Safety (TRAILS)"
+  amount: "$250,273"
+  agency: NSF
+  program: NSF Research Experiences for Teachers (RET) Sites
+  number: "2702009"
+  role: Co-PI
+  pi: Joshua Weese
+  lead: Wright State University
+  submitted: 2026-10-14
+  description: Research Experience for Teachers site in which rural Kansas and urban and suburban Ohio middle and high school teachers research when grounding a language model in a curriculum knowledge graph makes it more trustworthy for K-12 learners, then develop and publish curricular modules.
+
+- slug: acess
+  status: declined
+  follows: refactoring-computing-education
+  title: "Collaborative Research: Adaptive Computing Education for Student Success (ACESS)"
+  amount: "$858,464"
+  agency: NSF
+  program: NSF Research on Innovative Technologies for Enhanced Learning (RITEL)
+  number: "2604505"
+  role: Co-PI
+  pi: Nathan Bean
+  submitted: 2025-11-04
+  decided: 2026-09-02
+  description: Proposed an adaptive learning platform in which teachers select their course's learning goals and students choose among equivalent learning activities, with continuous assessment and scaffolding that fades as students gain mastery.
+
+- slug: refactoring-computing-education
+  status: declined
+  follows: cue-t
+  title: "Collaborative Research: Refactoring Computing Education for the 21st Century"
+  amount: "$870,617"
+  agency: NSF
+  program: NSF Research on Innovative Technologies for Enhanced Learning (RITEL)
+  number: "2507146"
+  role: Co-PI
+  pi: Nathan Bean
+  submitted: 2024-11-05
+  decided: 2025-05-22
+  description: Proposed a platform supporting mastery learning in introductory computing courses through diverse, adaptively-scaffolded learning activities chosen to match each course's learning goals.
+
+- slug: cue-t
+  status: declined
+  title: "CUE-T: Refactoring Undergraduate Computer Science for the 21st Century"
+  amount: "$1,999,992"
+  agency: NSF
+  program: "NSF IUSE: Computing in Undergraduate Education (CUE)"
+  number: "2245899"
+  role: Co-PI
+  pi: Eugene Vasserman
+  submitted: 2022-09-19
+  decided: 2023-04-11
+  description: Proposed a redesign of K-State's undergraduate computer science curriculum using modular courses built on mastery learning principles.
+
+- slug: tesseract-2016
+  status: declined
+  follows: tesseract-2015
+  title: "Track 1 DD: Transforming Educational Strategies for Science and Engineering through Applied Computational Thinking (TESSERACT)"
+  amount: "$2,079,783"
+  agency: NSF
+  program: NSF STEM + Computing (STEM+C) Partnerships
+  number: "1640180"
+  role: Co-PI
+  pi: Mitchell Neilsen
+  submitted: 2016-03-28
+  decided: 2016-09-09
+  description: Proposed building a model of how K-5 students learn computational thinking, a K-5 computational thinking curriculum embedded in science, math, and other subjects, and assessment tools suited to large-scale data collection.
+
+- slug: tesseract-2015
+  status: declined
+  title: "Track 1 EI: Transforming Educational Strategies for Science and Engineering through Applied Computational Thinking (TESSERACT)"
+  amount: "$1,250,000"
+  agency: NSF
+  program: NSF STEM + Computing (STEM+C) Partnerships
+  number: "1543107"
+  role: Co-PI
+  pi: Mitchell Neilsen
+  submitted: 2015-04-14
+  decided: 2015-08-03
+  description: Partnership between K-State Computer Science, the K-State College of Education, and USD 383 and USD 253 to integrate computational thinking into K-8 science and engineering instruction through in-service teacher training, a new College of Education course, and new computational thinking self-efficacy instruments for students and teachers.
+
+- slug: cs-trailblazers
+  status: declined
+  title: Computer Science Trailblazers
+  amount: "$1,403,530"
+  agency: Google
+  program: Google CS Capacity Awards
+  role: Co-PI
+  pi: Nathan Bean
+  submitted: 2015-01
+  decided: "2015"
+  description: Proposed growing K-State's undergraduate computer science capacity without sacrificing quality or diversity by adapting Progressive education, pairing project-based studio classes with individualized online instruction through a digital teaching platform.
+
+- slug: shift-cs
+  status: declined
+  title: "SHIFT-CS: Structured Holistic Individualized Foundations Teaching in Computer Science"
+  amount: "$249,950"
+  agency: NSF
+  program: "NSF IUSE: EHR Engaged Student Learning: Exploration"
+  number: "1505030"
+  role: Co-PI
+  pi: Nathan Bean
+  submitted: 2014-10-22
+  decided: 2015-02-15
+  description: Proposed adapting Progressive education to the teaching of STEM content, integrating knowledge across subject areas to support reasoning and knowledge transfer between them.

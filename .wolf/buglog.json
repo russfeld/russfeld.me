@@ -13,6 +13,20 @@
         "redirects",
         "index"
       ]
+    },
+    {
+      "id": "bug-002",
+      "date": "2026-12-08",
+      "file": "cv/cv.tex",
+      "error_message": "Font TS1/cmr/m/n/10.95=tcrm1095 at 10.95pt not loadable: Metric (TFM) file not found (minimal TeX Live, no metafont)",
+      "root_cause": "Text-mode \\$ (\\textdollar) comes from the TS1 font since LaTeX 2020; the minimal TeX install has no TS1 Type 1 fonts and no mktextfm, so it fails (with full TeX it silently became a bitmap Type 3 font). \\textasciitilde/\\textasciicircum have the same issue.",
+      "fix": "cv.tex: \\DeclareTextCommand{\\textdollar}{OT1}{\\char`\\$}; the tex-escape partial emits \\~{} and \\^{} instead. Test with MKTEXTFM=0 MKTEXPK=0 to simulate a clean image.",
+      "tags": [
+        "latex",
+        "fonts",
+        "cv",
+        "tex-live"
+      ]
     }
   ]
 }
