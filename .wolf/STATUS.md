@@ -18,13 +18,10 @@ Phases: 0 URL baseline ✅ · 1 lean theme ✅ · 2 data-driven CV + Research �
 
 ## 🔧 In progress (2026-12-08)
 
-- **Branch `fall2026-projects`** (staged, not committed): Fall 2026 projects, 642/643 names, SIGCSE 2027 DOI. The user commits this first.
-- **PDF CV build, Phases 0–2 done, unstaged in the same working tree.** After the user commits the above, `git switch -c cv-pdf` carries it over.
-  - Files: `cv/` (cv.tex, install-tex.sh, README.md), `scripts/build-cv.sh`, Dockerfile, workflow, `.devcontainer/*`, `.gitignore`, `config.toml`, `layouts/about/single.cvdata.tex`, `layouts/partials/cv/*`, `layouts/shortcodes/cv/grants.html`, `data/grants.yaml`, `data/awards.yaml`, `content/about/cv.md`.
-  - Removing the committed `static/assets/files/cv.pdf` (`git rm --cached`) is still to do on the new branch.
-  - Unverified: the Docker build (the PR check runs it) and a devcontainer rebuild.
-- **Plan:** `~/.claude/plans/cv-pdf-in-repo.md`. Next is Phase 3 (list sections to YAML: service, professional development, presentations and talks, courses, education).
-- The grants worksheet (`evals/grants-worksheet.md`) is complete and entered into `data/grants.yaml`.
+- **Merged:** PR #20 (Fall 2026 projects, SIGCSE DOI) and PR #21 (PDF CV built in CI, Phases 0–2 of `~/.claude/plans/cv-pdf-in-repo.md`).
+- **Staged on master, not committed:** Emporia State "Computer Science Expert (Part-Time)" experience entry, 2017–2019, NSF 1742519. It's in both `content/about/cv.md` and `cv/cv.tex`. This is not a grant role.
+- **Next: Phase 3** of the plan (list sections to YAML).
+- **Devcontainer rebuild pending:** until then, `latexmk` is the old apt TeX. A scratch install works with `cv/install-tex.sh <dir>`.
 
 ## Later
 

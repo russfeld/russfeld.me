@@ -63,6 +63,14 @@ I created a curriculum for middle school students attending a summer STEM camp. 
 * Administer the server hosting the online textbooks, the department Professional Program application site, the Group Advising Queue office hours system, and the department Discord server and bot
 * Supervised department videographers producing course videos (2020 - 2023)
 
+### Computer Science Expert (Part-Time)
+<i class="fas fa-fw fa-map-marker-alt"></i> [Emporia State University](https://www.emporia.edu), Emporia, KS  
+<i class="fas fa-fw fa-calendar-alt"></i> 2017 - 2019
+
+* Served as a computer science subject matter expert on the NSF-funded project [_Integration of Computing in Rural Agricultural Education_](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1742519) (Award #1742519)
+* Reviewed curriculum to integrate computational thinking concepts
+* Assisted with teacher professional development events
+
 ### Graduate Teaching Assistant
 <i class="fas fa-fw fa-map-marker-alt"></i> [Computer Science Department](https://cs.ksu.edu) - [Kansas State University](https://ksu.edu), Manhattan, KS  
 <i class="fas fa-fw fa-calendar-alt"></i> August 2017 - May 2018
