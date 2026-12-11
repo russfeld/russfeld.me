@@ -1,0 +1,13 @@
+# Student mentoring. Rendered on the CV by {{% cv/mentoring %}} and in the PDF by \cvMentoring
+# (layouts/about/single.cvdata.tex).
+# `items` are Markdown bullets shown on both. `projects` links the full list of student projects
+# (web: a line above the bullets; PDF: a final bullet with the absolute URL).
+# Counts below are by hand: check them against content/about/projects.md when adding projects.
+# In PDF text, " - " becomes an en dash.
+
+projects: /about/projects/
+items:
+  - Supervised 75+ CIS 597/598 senior projects (2016 - Present)
+  - Advised 14 Integrated Computer Science (ICS) capstone projects (2023 - Present)
+  - Served as customer and mentor for 13 CIS 641/642/643 software engineering team projects
+  - "Graduate mentoring: Joel Bland (M.S. project, autograder v2.0, with Dr. Josh Weese, 2022 - 2023); Friday James (Ph.D. research, with Dr. Josh Weese, 2024 - Present); Joshua Barron (Ph.D. research on knowledge graphs and mastery learning, 2025 - Present)"

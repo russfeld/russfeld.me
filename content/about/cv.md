@@ -92,13 +92,8 @@ Course materials: [textbooks.cs.ksu.edu](https://textbooks.cs.ksu.edu/) (current
 {{% cv/programs %}}
 
 ### Student Mentoring
-<i class="fas fa-fw fa-calendar-alt"></i> 2016 - Present  
-<i class="fas fa-fw fa-list"></i> [Full list of student projects](/about/projects/)
 
-* Supervised 75+ CIS 597/598 senior projects
-* Advised 14 Integrated Computer Science (ICS) capstone projects (2023 - Present)
-* Served as customer and mentor for 13 CIS 641/642/643 software engineering team projects
-* Graduate mentoring: Joel Bland (M.S. project, autograder v2.0, with Dr. Josh Weese, 2022 - 2023), Friday James (Ph.D. research, with Dr. Josh Weese, 2024 - Present), and Joshua Barron (Ph.D. research on knowledge graphs and mastery learning, 2025 - Present)
+{{% cv/mentoring %}}
 
 ## Honors & Awards
 

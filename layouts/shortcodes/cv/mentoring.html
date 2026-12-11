@@ -1,0 +1,8 @@
+{{- /* Student mentoring from data/cv/mentoring.yaml. Emits Markdown (call as {{% cv/mentoring %}}). */ -}}
+{{- with site.Data.cv.mentoring }}
+{{- with .projects }}
+<i class="fas fa-fw fa-list"></i> [Full list of student projects]({{ . }})
+{{ end }}
+{{ range .items }}* {{ . | safeHTML }}
+{{ end }}
+{{- end }}

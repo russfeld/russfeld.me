@@ -77,6 +77,18 @@
 {{ end -}}
 }
 
+{{- /* Student mentoring (data/cv/mentoring.yaml); the projects link becomes a last bullet with the absolute URL */}}
+{{- with site.Data.cv.mentoring }}
+\newcommand{\cvMentoring}{%
+\begin{itemize}
+{{ range .items }}  \item {{ replace (partial $tex .) " - " " -- " }}
+{{ end -}}
+{{ with .projects }}{{ $u := absURL . }}  \item Full list of projects: \href{ {{- $u -}} }{ {{- partial $tex (strings.TrimSuffix "/" (replaceRE `^https?://` "" $u)) -}} }
+{{ end -}}
+\end{itemize}
+}
+{{- end }}
+
 {{- /* Curriculum & program development (data/cv/programs.yaml) */}}
 \newcommand{\cvPrograms}{%
 {{ range partial "cv/items" (dict "items" site.Data.cv.programs "out" "pdf") -}}

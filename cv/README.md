@@ -13,6 +13,7 @@
    | `\cvEducation` | `data/cv/education.yaml` (degree fields, `advisors`, `honors`, `works`, `summary`) |
    | `\cvCourses` | `data/cv/courses.yaml` (groups of courses, one table each; a shared `description` goes in a row under its course via `\cvdesc`) |
    | `\cvPrograms` | `data/cv/programs.yaml` (Curriculum & Program Development entries) |
+   | `\cvMentoring` | `data/cv/mentoring.yaml` (shared bullets; counts are by hand, check them against `content/about/projects.md`) |
    | `\cvService` | `data/cv/service.yaml` (subsections with entries; PDF bullets only from `pdf.items`) |
    | `\cvDevelopment` | `data/cv/development.yaml` (`memberships`, `workshops`; `url` links the title on the web only) |
    | `\cvInvitedTalks`, `\cvPresentations` | `data/cv/talks.yaml` (`invited`, `presentations`; web `video`/`slides` links; PDF line from `pdf.venue` or `pdf.line`) |
@@ -21,7 +22,7 @@
 2. `cv.tex` does `\input{cvdata}`, calls those macros wherever it wants them (so the PDF's section order is set here), and reads publications straight from `../bib/papers.bib` with biblatex.
 3. `latexmk` builds the PDF. Any LaTeX error fails the build, so a broken CV blocks the deploy (the Dockerfile `cv` stage; pull requests run the same build as a check).
 
-Prose sections (summary, experience, student mentoring) are still hand-written here, and separately in `content/about/cv.md`.
+Prose sections (summary, professional experience) are still hand-written here, and separately in `content/about/cv.md`.
 
 ## Editing data
 
