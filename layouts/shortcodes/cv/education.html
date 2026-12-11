@@ -1,0 +1,27 @@
+{{- /* Degrees from data/cv/education.yaml. Emits Markdown (call as {{% cv/education %}}) so headings get ids for the toc. */ -}}
+{{- $icon := dict
+  "school" `<i class="fas fa-fw fa-map-marker-alt"></i>`
+  "date" `<i class="fas fa-fw fa-calendar-alt"></i>`
+  "cert" `<i class="fas fa-fw fa-certificate"></i>`
+  "advisor" `<i class="fas fa-fw fa-graduation-cap"></i>`
+  "work" `<i class="fas fa-fw fa-file-alt"></i>` -}}
+{{- range partial "cv/items" (dict "items" site.Data.cv.education "out" "web") }}
+{{- $lines := slice (printf "%s [%s](%s), %s" $icon.school .school .school_url .location) (printf "%s %s" $icon.date .date) }}
+{{- $gpa := printf "GPA: %s" .gpa }}{{ with .distinction }}{{ $gpa = printf "%s Graduate - %s" . $gpa }}{{ end }}
+{{- $lines = $lines | append (printf "%s %s" $icon.cert $gpa) }}
+{{- range .honors }}{{ $lines = $lines | append (printf "%s %s" $icon.cert .) }}{{ end }}
+{{- with .advisors }}
+  {{- $names := slice }}{{ range . }}{{ $names = $names | append (printf "[%s](%s)" .name .url) }}{{ end }}
+  {{- $lines = $lines | append (printf "%s %s: %s" $icon.advisor (cond (gt (len .) 1) "Co-Major Professors" "Major Professor") (delimit $names " and ")) }}
+{{- end }}
+{{- range .works }}
+  {{- $t := .title }}{{ with .url }}{{ $t = printf "[%s](%s)" $t . }}{{ end }}
+  {{- $l := printf "%s %s: _%s_" $icon.work .label $t }}{{ with .term }}{{ $l = printf "%s (%s)" $l . }}{{ end }}
+  {{- $lines = $lines | append $l }}
+{{- end }}
+### {{ .degree }}
+{{ delimit $lines "  \n" | safeHTML }}
+{{ with .summary }}
+{{ . | safeHTML }}
+{{ end }}
+{{- end }}

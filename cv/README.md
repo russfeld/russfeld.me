@@ -10,6 +10,7 @@
    |---|---|
    | `\cvAwards` | `data/awards.yaml` |
    | `\cvGrants`, `\cvInternalGrants`, `\cvProposals` | `data/grants.yaml` (by `type` / `status`) |
+   | `\cvEducation` | `data/cv/education.yaml` (degree fields, `advisors`, `honors`, `works`, `summary`) |
    | `\cvCourses` | `data/cv/courses.yaml` (groups of courses, one table each; a shared `description` goes in a row under its course via `\cvdesc`) |
    | `\cvPrograms` | `data/cv/programs.yaml` (Curriculum & Program Development entries) |
    | `\cvService` | `data/cv/service.yaml` (subsections with entries; PDF bullets only from `pdf.items`) |

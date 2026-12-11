@@ -17,32 +17,7 @@ outputs: [html, cvdata]
 
 ## Education
 
-### Ph.D. Computer Science
-<i class="fas fa-fw fa-map-marker-alt"></i> [Kansas State University](https://ksu.edu), Manhattan, KS  
-<i class="fas fa-fw fa-calendar-alt"></i> Expected 2027  
-<i class="fas fa-fw fa-certificate"></i> GPA: 4.0/4.0  
-<i class="fas fa-fw fa-graduation-cap"></i> Co-Major Professors: [Dr. Nathan Bean](https://www.nathanhbean.com/) and [Dr. Joshua Weese](https://weeser.net)  
-<i class="fas fa-fw fa-file-alt"></i> Research Proficiency Exam: _Examining Rural Identity in Middle and High School CS Students_ (Fall 2024)
-
-My Ph.D. research includes analyzing the quality and effectiveness of our online Computer Science courses as well as our K-12 teacher training program and curriculum focused on rural schools.
-
-### M.S. Computer Science
-<i class="fas fa-fw fa-map-marker-alt"></i> [Kansas State University](https://ksu.edu), Manhattan, KS  
-<i class="fas fa-fw fa-calendar-alt"></i> May 2018  
-<i class="fas fa-fw fa-certificate"></i> GPA: 4.0/4.0  
-<i class="fas fa-fw fa-graduation-cap"></i> Major Professor: [Dr. Daniel Andresen](https://cs.ksu.edu/~dan)  
-<i class="fas fa-fw fa-file-alt"></i> Thesis: _[Mission to Mars: A Computer Science Curriculum for Middle School STEM Camps](http://hdl.handle.net/2097/38864)_
-
-I created a curriculum for middle school students attending a summer STEM camp. My research involved analyzing the curriculum's learning objectives aligned with common computational thinking skills and the curriculum's effect on student self-efficacy in those computational thinking skills.
-
-### B.S. Computer Science
-<i class="fas fa-fw fa-map-marker-alt"></i> [Kansas State University](https://ksu.edu), Manhattan, KS  
-<i class="fas fa-fw fa-calendar-alt"></i> December 2008  
-<i class="fas fa-fw fa-certificate"></i> Magna Cum Laude Graduate - GPA: 3.867/4.0   
-<i class="fas fa-fw fa-certificate"></i> Completed College of Engineering Honors Program  
-<i class="fas fa-fw fa-certificate"></i> Member of Kansas Gamma Chapter of the [Tau Beta Pi](https://www.tbp.org/) Engineering Honor Society  
-<i class="fas fa-fw fa-file-alt"></i> Senior Project: _AJAX Based Web Form Creator and Database Host System_  
-<i class="fas fa-fw fa-file-alt"></i> Honors Project: _[Implementing a Two-Phase Algorithm for Solving a Rubik's Cube](/projects/rubiks)_  
+{{% cv/education %}}
 
 ## Professional Experience
 
