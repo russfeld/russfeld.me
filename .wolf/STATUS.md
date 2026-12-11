@@ -19,8 +19,9 @@ Phases: 0 URL baseline ✅ · 1 lean theme ✅ · 2 data-driven CV + Research �
 ## 🔧 In progress (2026-12-11)
 
 - **Phase 3** of `~/.claude/plans/cv-pdf-in-repo.md` (list sections to YAML in `data/cv/`):
-  - ✅ Service (PR #22), ✅ Professional Development and ✅ Talks (branch `cv-profdev`, PR open)
-  - Next: 4. Courses (PDF tables, web keeps per-course prose via `description`), 5. Education, 6. Student Mentoring (if list-like)
+  - ✅ Service (PR #22), ✅ Professional Development + Talks (PR #23), ✅ Courses + Curriculum & Program Development (branch `cv-courses`, stacked on #23)
+  - Courses decisions (user, 2026-12-11): both outputs use the PDF split (course tables, then Curriculum & Program Development, then Student Mentoring); every course gets a shared `description` (PDF: full-width row via `\cvdesc`); program text lives in `data/cv/programs.yaml`; no teacher-effectiveness numbers anywhere
+  - Next: write `description`s for the CC 410/520/110/310/210, CC 710/711/730/750 and HS courses (user to review); then 5. Education, 6. Student Mentoring
 - **Pattern per section:** a YAML file, a Markdown-emitting shortcode (`{{% %}}`), a macro in `layouts/about/single.cvdata.tex`, called from `cv/cv.tex`. Verify: PDF text diff empty (pdfjs script, see cerebrum), CV HTML diff only intended, About page unchanged, `check-urls.sh` passes. Where web and PDF order differed, the PDF order was used.
 - **Talk pages stay at `/talks/`** (user, 2026-12-11: most are not research).
 - Emporia State entry was committed in `654b332`; the devcontainer rebuild is done (TL2025 at `/usr/local/texlive`).

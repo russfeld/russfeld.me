@@ -164,3 +164,9 @@ description: chronological action log per session, consolidated weekly
 | 17:30 | Created layouts/shortcodes/cv/talks.html | — | ~239 |
 | 17:31 | Created layouts/shortcodes/cv/talks.html | — | ~247 |
 | 17:31 | Edited layouts/about/single.cvdata.tex | modified Talks() | ~221 |
+| 17:47 | Created data/cv/courses.yaml | — | ~1810 |
+| 17:47 | Created data/cv/programs.yaml | — | ~710 |
+| 17:48 | Edited layouts/partials/cv/tex.html | 1→3 lines | ~46 |
+| 17:48 | Created layouts/shortcodes/cv/courses.html | — | ~182 |
+| 17:48 | Created layouts/shortcodes/cv/programs.html | — | ~110 |
+| 17:48 | Edited layouts/about/single.cvdata.tex | modified Courses() | ~312 |
