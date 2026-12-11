@@ -141,3 +141,18 @@ description: chronological action log per session, consolidated weekly
 | 02:33 | Created layouts/about/single.cvdata.tex | — | ~606 |
 | 02:34 | Created scripts/build-cv.sh | — | ~264 |
 | 02:37 | Created cv/README.md | — | ~691 |
+| 03:00 | Session end: 11 writes across 9 files (grants-worksheet.md, install-tex.sh, build-cv.sh, Dockerfile, docker-image.yml) | 3 reads | ~9230 tok |
+
+## Session: 2026-12-11 17:04
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+
+## Session: 2026-12-11 17:06
+
+| Time | Action | File(s) | Outcome | ~Tokens |
+|------|--------|---------|---------|--------|
+| 17:19 | Created data/cv/service.yaml | — | ~2895 |
+| 17:19 | Created layouts/shortcodes/cv/service.html | — | ~121 |
+| 17:19 | Edited layouts/about/single.cvdata.tex | modified Service() | ~163 |
+| 17:20 | Edited cv/README.md | 2→3 lines | ~56 |

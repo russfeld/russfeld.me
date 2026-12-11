@@ -1,7 +1,7 @@
 # anatomy.md
 
-> Auto-maintained by OpenWolf. Last scanned: 2026-12-08T02:37:08.626Z
-> Files: 514 tracked | Anatomy hits: 0 | Misses: 0
+> Auto-maintained by OpenWolf. Last scanned: 2026-12-11T17:20:33.892Z
+> Files: 516 tracked | Anatomy hits: 0 | Misses: 0
 
 > Project structure index. Auto-maintained by OpenWolf hooks and daemon.
 > Run `openwolf scan` to generate, or wait for the first Claude Code session.
@@ -280,12 +280,16 @@
 ## cv/
 
 - `install-tex.sh` — Minimal TeX Live for building cv/cv.tex. Shared by .devcontainer/Dockerfile and the site Dockerfile. (~426 tok)
-- `README.md` — Project documentation (~647 tok)
+- `README.md` — Project documentation (~674 tok)
 
 ## data/
 
 - `awards.yaml` — Honors & awards, newest first. Rendered on the CV by {{% cv/awards %}} and on the (~477 tok)
 - `grants.yaml` — Grants and grant proposals, newest first within each group. Rendered by {{% cv/grants %}} on the web (~3265 tok)
+
+## data/cv/
+
+- `service.yaml` — Service activities, as a list of CV subsections. Rendered on the CV by {{% cv/service %}} and in the (~2895 tok)
 
 ## evals/
 
@@ -308,7 +312,7 @@
 ## layouts/about/
 
 - `list.html` (~90 tok)
-- `single.cvdata.tex` (~606 tok)
+- `single.cvdata.tex` (~764 tok)
 - `single.html` (~90 tok)
 
 ## layouts/partials/
@@ -368,6 +372,7 @@
 
 - `awards.html` (~176 tok)
 - `grants.html` (~457 tok)
+- `service.html` (~121 tok)
 
 ## layouts/tags/
 
