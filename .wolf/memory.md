@@ -171,3 +171,9 @@ description: chronological action log per session, consolidated weekly
 | 17:48 | Created layouts/shortcodes/cv/programs.html | — | ~110 |
 | 17:48 | Edited layouts/about/single.cvdata.tex | modified Courses() | ~312 |
 | 18:07 | Session end: 18 writes across 14 files (service.yaml, service.html, single.cvdata.tex, README.md, development.yaml) | 1 reads | ~10461 tok |
+| 18:10 | Created data/cv/education.yaml | — | ~868 |
+| 18:10 | Created layouts/shortcodes/cv/education.html | — | ~420 |
+| 18:10 | Edited layouts/about/single.cvdata.tex | modified Education() | ~373 |
+| 18:11 | Created data/cv/mentoring.yaml | — | ~280 |
+| 18:11 | Created layouts/shortcodes/cv/mentoring.html | — | ~83 |
+| 18:11 | Edited layouts/about/single.cvdata.tex | expanded (+12 lines) | ~149 |

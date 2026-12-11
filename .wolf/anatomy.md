@@ -1,7 +1,7 @@
 # anatomy.md
 
-> Auto-maintained by OpenWolf. Last scanned: 2026-12-11T17:48:04.420Z
-> Files: 526 tracked | Anatomy hits: 0 | Misses: 0
+> Auto-maintained by OpenWolf. Last scanned: 2026-12-11T18:11:43.222Z
+> Files: 530 tracked | Anatomy hits: 0 | Misses: 0
 
 > Project structure index. Auto-maintained by OpenWolf hooks and daemon.
 > Run `openwolf scan` to generate, or wait for the first Claude Code session.
@@ -291,6 +291,8 @@
 
 - `courses.yaml` — Courses, as a list of CV subsections (groups). Rendered on the CV by {{% cv/courses %}} and in the P (~1810 tok)
 - `development.yaml` — Professional development. Rendered on the CV by {{% cv/development %}} and in the PDF by \cvDevelopm (~493 tok)
+- `education.yaml` — Degrees, newest first. Rendered on the CV by {{% cv/education %}} and in the PDF by \cvEducation (~868 tok)
+- `mentoring.yaml` — Student mentoring. Rendered on the CV by {{% cv/mentoring %}} and in the PDF by \cvMentoring (~280 tok)
 - `programs.yaml` — Curriculum & program development. Rendered on the CV by {{% cv/programs %}} and in the PDF by \cvPro (~710 tok)
 - `service.yaml` — Service activities, as a list of CV subsections. Rendered on the CV by {{% cv/service %}} and in the (~2895 tok)
 - `talks.yaml` — Invited talks and selected presentations. Rendered on the CV by {{% cv/talks group="invited" %}} / (~2303 tok)
@@ -316,7 +318,7 @@
 ## layouts/about/
 
 - `list.html` (~90 tok)
-- `single.cvdata.tex` (~1450 tok)
+- `single.cvdata.tex` (~1942 tok)
 - `single.html` (~90 tok)
 
 ## layouts/partials/
@@ -382,7 +384,9 @@
 - `awards.html` (~176 tok)
 - `courses.html` (~182 tok)
 - `development.html` (~154 tok)
+- `education.html` (~420 tok)
 - `grants.html` (~457 tok)
+- `mentoring.html` (~83 tok)
 - `programs.html` (~110 tok)
 - `service.html` (~121 tok)
 - `talks.html` (~247 tok)

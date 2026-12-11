@@ -1,13 +1,13 @@
 {
   "version": 1,
   "meta": {
-    "lastScanned": "2026-12-11T17:48:04.420Z",
-    "fileCount": 526,
+    "lastScanned": "2026-12-11T18:11:43.222Z",
+    "fileCount": 530,
     "hits": 0,
     "misses": 0,
-    "renderedHash": "ee6010b6443bffcb0382fcc922e29224fcdb8b1c1f4ceb5bb2e50971011bdc6f",
-    "storeUpdatedAt": "2026-12-11T17:48:04.435Z",
-    "rootHash": "a313a800e6ad7deb"
+    "renderedHash": "0678792873f104b54896d7aa75cba1a6e6d465c118f5638f325964a70cb51da2",
+    "storeUpdatedAt": "2026-12-11T18:11:43.235Z",
+    "rootHash": "dcd24f512bbb481b"
   },
   "files": {
     ".devcontainer/compose.yml": {
@@ -4657,11 +4657,11 @@
     },
     "layouts/about/single.cvdata.tex": {
       "description": "",
-      "tokens": 1450,
-      "hash": "d6f75ad14a8c50f8",
-      "size": 5435,
-      "mtimeMs": 1797011284346.564,
-      "updatedAt": "2026-12-11T17:48:04.420Z",
+      "tokens": 1942,
+      "hash": "e92eb1231449ab16",
+      "size": 7280,
+      "mtimeMs": 1797012703150.769,
+      "updatedAt": "2026-12-11T18:11:43.222Z",
       "source": "hook"
     },
     "cv/README.md": {
@@ -4779,6 +4779,42 @@
       "size": 409,
       "mtimeMs": 1797011284153.5657,
       "updatedAt": "2026-12-11T17:48:04.225Z",
+      "source": "hook"
+    },
+    "data/cv/education.yaml": {
+      "description": "Degrees, newest first. Rendered on the CV by {{% cv/education %}} and in the PDF by \\cvEducation",
+      "tokens": 868,
+      "hash": "53623cd396fb05ec",
+      "size": 3038,
+      "mtimeMs": 1797012640896.6467,
+      "updatedAt": "2026-12-11T18:10:40.988Z",
+      "source": "hook"
+    },
+    "layouts/shortcodes/cv/education.html": {
+      "description": "",
+      "tokens": 420,
+      "hash": "da911ecbfa14a842",
+      "size": 1574,
+      "mtimeMs": 1797012641106.8982,
+      "updatedAt": "2026-12-11T18:10:41.183Z",
+      "source": "hook"
+    },
+    "data/cv/mentoring.yaml": {
+      "description": "Student mentoring. Rendered on the CV by {{% cv/mentoring %}} and in the PDF by \\cvMentoring",
+      "tokens": 280,
+      "hash": "ec02d35446ed6559",
+      "size": 978,
+      "mtimeMs": 1797012702727.0608,
+      "updatedAt": "2026-12-11T18:11:42.841Z",
+      "source": "hook"
+    },
+    "layouts/shortcodes/cv/mentoring.html": {
+      "description": "",
+      "tokens": 83,
+      "hash": "1e5e32541d483d46",
+      "size": 310,
+      "mtimeMs": 1797012702956.9497,
+      "updatedAt": "2026-12-11T18:11:43.031Z",
       "source": "hook"
     }
   },
