@@ -1,0 +1,10 @@
+{{- /* Service activities from data/cv/service.yaml. Emits Markdown (call as {{% cv/service %}}) so headings get ids for the toc. */ -}}
+{{- $cal := `<i class="fas fa-fw fa-calendar-alt"></i>` -}}
+{{- range site.Data.cv.service }}
+### {{ .title }}
+{{ range partial "cv/items" (dict "items" .entries "out" "web") }}
+**{{ .title | safeHTML }}** <br>{{ $cal | safeHTML }} {{ .years }}
+{{ with .items }}
+{{ range . }}* {{ . | safeHTML }}
+{{ end }}{{ end }}{{ end }}
+{{- end }}

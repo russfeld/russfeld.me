@@ -17,6 +17,22 @@
 \oneline{ {{- partial $tex .title -}} }{ {{- replace (partial $tex $years) " - " " -- " -}} }
 {{ end -}}
 }
+
+{{- /* Service (data/cv/service.yaml): one line per entry; bullets only from `pdf.items` */}}
+\newcommand{\cvService}{%
+{{ range site.Data.cv.service -}}
+\subsection{ {{- partial $tex .title -}} }
+{{ range partial "cv/items" (dict "items" .entries "out" "pdf") -}}
+\oneline{ {{- replace (partial $tex .title) " - " " -- " -}} }{ {{- replace (partial $tex .years) " - " " -- " -}} }
+{{ with .pdf }}{{ with .items -}}
+\begin{itemize}
+{{ range . }}  \item {{ replace (partial $tex .) " - " " -- " }}
+{{ end -}}
+\end{itemize}
+{{ end }}{{ end -}}
+{{ end }}
+{{ end -}}
+}
 {{ range slice (slice "cvGrants" "external") (slice "cvInternalGrants" "internal") (slice "cvProposals" "proposals") }}
 {{- $group := index . 1 }}
 \newcommand{\{{ index . 0 }}}{%

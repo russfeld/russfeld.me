@@ -1,0 +1,221 @@
+# Service activities, as a list of CV subsections. Rendered on the CV by {{% cv/service %}} and in the
+# PDF by \cvService (layouts/about/single.cvdata.tex).
+# Each entry: `title`, `years` (a string), and optional `items` (Markdown bullets, web only).
+# The PDF shows one line per entry, plus bullets only from `pdf.items`. `pdf:` is a map of PDF-only
+# replacements (e.g. a shorter `title`); `web: false` / `pdf: false` hide an entry in that output.
+# In PDF text, " - " becomes an en dash.
+
+- title: Department & University
+  entries:
+    - title: Computer Science Department Computational Core Committee Chair
+      years: 2021 - Present
+      pdf:
+        title: Computer Science Department Computational Core Committee - Chair
+
+    - title: Computer Science Department Curriculum Committee
+      years: 2023 - Present
+
+    - title: Computer Science Department Assessment Committee
+      years: "2023"
+
+    - title: Computer Science Department Academic Standards Committee
+      years: 2022, 2024 - Present
+      items:
+        - Chair, 2025
+      pdf:
+        title: Computer Science Department Academic Standards Committee (Chair, 2025)
+
+    - title: Computer Science Department Teaching Faculty Task Force
+      years: 2021 - 2022
+      items:
+        - Chair, Spring 2022
+      pdf:
+        title: Computer Science Department Teaching Faculty Task Force (Chair, Spring 2022)
+
+    - title: Computer Science Department Online Degree Program Task Force Chair
+      years: "2022"
+      pdf:
+        title: Computer Science Department Online Degree Program Task Force - Chair
+
+    - title: College of Engineering Strategic Teaching Working Group
+      years: "2020"
+
+    - title: Computer Science Department Instructor Search Committee
+      years: "2019"
+
+    - title: Applied Computer Science Program Committee
+      years: "2019"
+
+    - title: K-State Computer Science Recruiting & Outreach Events
+      years: 2019 - Present
+      items:
+        - Engineering Scholar Days and Senior Days presentations (2021 - 2023)
+        - Kansas CTE Conference recruiting booth (2022 - Present)
+        - KC STEM Alliance and Project Lead the Way CS Teacher/Mentor Days (2019, 2020, 2024)
+        - NCWIT Aspirations in Computing Award Ceremony booth (2020)
+        - DigiGirlz event at Johnson County Community College (2019)
+        - UrbanTEC virtual event presentation (2020)
+        - St. James Academy college night and engineering recruiting events (2023 - 2025)
+        - K-State Digital Summit sessions and planning (2023 - 2025)
+      pdf:
+        items:
+          - Engineering Scholar Days and Senior Days (2021 - 2023); Kansas CTE Conference recruiting booth (2022 - Present)
+          - KC STEM Alliance and Project Lead the Way CS Teacher/Mentor Days (2019, 2020, 2024); NCWIT Aspirations booth (2020)
+          - DigiGirlz at Johnson County Community College (2019); UrbanTEC virtual event (2020)
+          - St. James Academy college night and engineering events (2023 - 2025); K-State Digital Summit (2023 - 2025)
+
+    - title: Computer Science Department Open House Advisor
+      years: 2013 - 2017
+      items:
+        - Coordinated department student groups and events for open house
+        - Worked with student led committee to promote department
+        - Department displays won a Steel Ring display award (2014), the department's first Yellow Brick award (2015), and a College of Engineering top award for a CIS 190 team display (2016)
+      pdf:
+        items:
+          - Displays won a Steel Ring display award (2014), the department's first Yellow Brick award (2015), and a College of Engineering top award (2016)
+
+    - title: Computer Science Undergraduate Advising & Recruitment Committee
+      years: 2013 - 2017
+      items:
+        - Discussed and provided guidance on issues related to recruiting and advising undergraduate students in computer science
+
+    - title: K-State Campus IT Search Committees
+      years: 2013 - 2014
+      items:
+        - Served on search committees for programmer and IT leadership positions in the Department of Communications & Agricultural Education, K-MAR-105, and the Biosecurity Research Institute
+
+- title: Student Organizations
+  entries:
+    - title: Faculty Advisor for K-State Computer Science Graduate Student Association
+      years: 2022 - Present
+      pdf:
+        title: Faculty Advisor, K-State Computer Science Graduate Student Association
+
+    - title: Faculty Co-Advisor for K-State Association for Computing Machinery (ACM) Student Chapter
+      years: 2014 - 2017, 2021 - Present
+      pdf:
+        title: Faculty Co-Advisor, K-State ACM Student Chapter
+
+    - title: Faculty Advisor for K-State Web Development Club
+      years: 2015 - 2017, 2020 - 2022
+      pdf:
+        title: Faculty Advisor, K-State Web Development Club
+
+    - title: Faculty Mentor for K-State Cyber Defense Team
+      years: 2018 - 2019
+      items:
+        - Mentored the [K-State team](https://www.k-state.edu/media/newsreleases/2018-12/cyberdefense12518.html) competing at Argonne National Laboratory and assisted with local contests
+      pdf:
+        title: Faculty Mentor, K-State Cyber Defense Team
+
+    - title: Faculty Co-Advisor for Kansas Gamma Chapter of Tau Beta Pi
+      years: 2016 - 2017
+      pdf:
+        title: Faculty Co-Advisor, Kansas Gamma Chapter of Tau Beta Pi
+
+- title: Professional Service & Peer Review
+  entries:
+    - title: Reviewer for ACM Special Interest Group on Computer Science Education (SIGCSE) Technical Symposium
+      years: 2016 - Present
+      pdf:
+        title: Reviewer, ACM SIGCSE Technical Symposium
+
+    - title: Reviewer for ACM Special Interest Group on Computer Science Education (SIGCSE) ITiCSE Conference
+      years: 2021 - Present
+      pdf:
+        title: Reviewer, ACM ITiCSE Conference
+
+    - title: Reviewer for ACM Special Interest Group on Computer Science Education (SIGCSE) CompED Conference
+      years: 2023 - Present
+      pdf:
+        title: Reviewer, ACM CompEd Conference
+
+    - title: Reviewer for Consortium for Computing Sciences in Colleges (CCSC) Central Plains Conference
+      years: 2021 - 2022, 2025
+      pdf:
+        title: Reviewer, CCSC Central Plains Conference
+
+    - title: Reviewer for RESPECT (Research on Equity and Sustained Participation in Engineering, Computing, and Technology) Conference
+      years: "2025"
+      pdf:
+        title: Reviewer, RESPECT Conference
+
+    - title: Reviewer for Military Behavioral Health Journal
+      years: 2019 - 2020
+      pdf:
+        title: Reviewer, Military Behavioral Health Journal
+
+    - title: Kansas Core Outcomes Group (KCOG) Delegate and Faculty Co-Chair
+      years: "2023"
+
+    - title: Cyber Pipeline Summer Workshop & Kansas CSTA (CS4KS) Conference Organizer
+      years: 2023 - Present
+      items:
+        - Co-host an annual summer workshop for Cyber Pipeline teachers and a statewide conference for the Kansas chapter of CSTA at K-State with Dr. Nathan Bean, Dr. Josh Weese, and Dr. David Allen
+        - Partnered with Perla Weaver to host an AP Computer Science training for teachers (2024)
+      pdf:
+        title: Organizer, Cyber Pipeline Summer Workshop & Kansas CSTA (CS4KS) Conference
+
+    - title: National Extension Technology Conference (NETC) 2014 Planning Committee
+      years: 2013 - 2014
+      items:
+        - Helped plan, set up, and coordinate conference events held in Manhattan, KS
+        - Co-emceed one of the conference functions
+
+- title: K-12 & Community Outreach
+  entries:
+    - title: Career & Technical Education (CTE) Advisory Committees
+      years: 2021 - Present
+      items:
+        - Kansas City Kansas Public Schools (2021 - Present)
+        - Manhattan High School (2022 - Present)
+        - Olathe Public Schools (2022 - Present)
+        - Blue Valley School District (2023 - Present)
+        - Washburn Rural High School (2024 - Present)
+        - Gardner Edgerton School District (2025 - Present)
+      pdf:
+        items:
+          - Kansas City Kansas Public Schools (since 2021); Manhattan High School (since 2022); Olathe Public Schools (since 2022); Blue Valley School District (since 2023); Washburn Rural High School (since 2024); Gardner Edgerton School District (since 2025)
+
+    - title: Kansas Career & Technical Education (CTE) IT Cluster Review Group
+      years: "2021"
+      pdf:
+        title: Kansas CTE IT Cluster Review Group
+
+    - title: Kansas 4-H Photography Judge
+      years: 2014 - Present
+      items:
+        - Provided ratings, critiques and feedback to youth 4-H photographers at many 4-H events throughout the year
+        - Met with 4-H youths in person to discuss how to improve their work
+
+    - title: Kansas STARBASE Program
+      years: 2015 - 2017
+      items:
+        - Presented sessions about computer programming for Kansas youth
+        - Introduced high performance computing and led tours of the Beocat supercomputer at K-State
+      pdf:
+        title: Kansas STARBASE Program - programming sessions and Beocat supercomputer tours
+
+    - title: Kansas 4-H Discovery Days
+      years: 2014 - 2016
+      items:
+        - Taught classes on programming and computer science to 4-H teens
+      pdf:
+        title: Kansas 4-H Discovery Days - programming classes for 4-H teens
+
+    - title: USD 383 Summer STEM Camp
+      years: 2014 - 2016
+      items:
+        - Collaborated with teachers from USD 383 (Manhattan) and K-State College of Education students to develop curriculum materials
+        - Taught 4 weeks of classes to grade and middle school students
+        - Trained teachers to be more comfortable teaching programming
+        - Collected research data to rate effectiveness of the course
+      pdf:
+        title: USD 383 Summer STEM Camp - curriculum, teaching, and teacher training
+
+    - title: K-State Office for the Advancement of Women in Science and Engineering (KAWSE) GROW & EXCITE Outreach Programs
+      years: 2013 - 2015
+      items:
+        - Presented lessons about computer science and high-performance computing to middle and high school girls
+      pdf:
+        title: KAWSE GROW & EXCITE Outreach Programs

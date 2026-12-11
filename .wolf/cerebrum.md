@@ -35,6 +35,8 @@ budget_tokens: 2000
 - [2026-12-08] Hugo templates: never pipe into `replace` (`x | replace "a" "b"` passes x as the NEW argument, silently producing empty strings); call `replace $s "a" "b"` explicitly. Partials can only `return` once, at the end (not inside if/range).
 - [2026-12-08] Testing the minimal TeX install with /usr/bin on PATH is not clean: system mktextfm/mf silently fill in missing fonts. Set MKTEXTFM=0 MKTEXPK=0 (and check `pdffonts` for Type 3) to simulate the Docker image.
 - [2026-12-08] Don't `git rm --cached` / stage anything while the user's staged commit is pending on the current branch; leave new work unstaged until they commit.
+- [2026-12-11] Markdown-emitting shortcodes (`{{% %}}`): pipe text fields through `safeHTML`. Plain `{{ . }}` escapes `'` to `&#39;`, so Goldmark's typographer skips the smart quote ("department's" lost its &rsquo;).
+- [2026-12-11] No poppler/pdftotext in the rebuilt devcontainer and no sudo: extract PDF text for CV diffs with pdfjs-dist (`npm i pdfjs-dist` in the scratchpad, small getTextContent script).
 
 ## Decision Log
 

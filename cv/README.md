@@ -10,6 +10,7 @@
    |---|---|
    | `\cvAwards` | `data/awards.yaml` |
    | `\cvGrants`, `\cvInternalGrants`, `\cvProposals` | `data/grants.yaml` (by `type` / `status`) |
+   | `\cvService` | `data/cv/service.yaml` (subsections with entries; PDF bullets only from `pdf.items`) |
    | `\cvUpdated` | env `HUGO_CV_UPDATED`: date of the last commit touching `data/`, `bib/`, `cv/` or `content/about/cv.md` |
 
 2. `cv.tex` does `\input{cvdata}`, calls those macros wherever it wants them (so the PDF's section order is set here), and reads publications straight from `../bib/papers.bib` with biblatex.
