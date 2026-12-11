@@ -1,0 +1,208 @@
+# Invited talks and selected presentations. Rendered on the CV by {{% cv/talks group="invited" %}} /
+# {{% cv/talks group="presentations" %}} and in the PDF by \cvInvitedTalks / \cvPresentations
+# (layouts/about/single.cvdata.tex). Talk pages themselves stay in content/talks/ (/talks/...).
+#
+# Each entry:
+#   title     talk title (bold on the web, italic in the PDF)
+#   venue     Markdown shown after the title on the web, connector included (e.g. "at _Some Conference_")
+#   years     a string
+#   sessions  optional list of {venue, years}, one line each on the web instead of venue/years
+#   video     optional link (e.g. /talks/<page>/), shown as "Video" on the web
+#   slides    optional link, shown as "Slides" on the web
+#   items     optional Markdown bullets, web only
+#   pdf       map of PDF-only fields: `venue` (plain, after the title), or `line` to replace the whole
+#             line (Markdown, _italic_ allowed), and `items` (the PDF's only bullets)
+# `web: false` / `pdf: false` hide an entry in that output. In PDF text, " - " becomes an en dash.
+
+invited:
+  - title: Using Hugo and Other Free Tools to Develop Resources
+    venue: at _Kansas OER Virtual Summit 2022_
+    years: "2022"
+    video: /talks/oersummit2022/
+    pdf:
+      venue: Kansas OER Virtual Summit
+
+  - title: Computer Science in the Real World
+    venue: at _K-State Have a Byte 2019_
+    years: "2019"
+    video: /talks/haveabyte2019/
+    items:
+      - Described new Computational Core Curriculum
+      - Explained motivation behind course design
+      - Encouraged audience to check out free demo
+    pdf:
+      venue: K-State Have a Byte
+
+  - title: Computer Tear-Down Workshop
+    venue: for _K-State ACM Women in Computing (ACM-W)_
+    years: 2015 - 2016
+    items:
+      - Demonstrated how to disassemble and reassemble a computer
+      - Describe how each part of the computer functions
+      - Give tips on purchasing new equipment and safety
+    pdf:
+      venue: K-State ACM Women in Computing (ACM-W)
+
+  - title: Technology == Change
+    venue: at _Marshall Co. KS Extension Council Board Meeting_
+    years: "2015"
+    items:
+      - Discuss the many links between technology and extension
+    pdf:
+      venue: Marshall Co. KS Extension Council Board Meeting
+
+  - title: Creating Video Games using Scratch
+    venue: at _K-State ACM & ACM-W Hour of Code_
+    years: "2014"
+    pdf:
+      venue: K-State ACM & ACM-W Hour of Code
+
+  - title: Exploring Computer Programming in Scratch
+    venue: for _CHIEF STEM Club_ (with Nathan Bean)
+    years: "2014"
+    pdf:
+      venue: CHIEF STEM Club (with Nathan Bean)
+
+  - title: Technology Petting Zoo
+    venue: adult session at _Kansas 4-H Ambassador Training_
+    years: 2010 - 2014, 2016
+    items:
+      - Hands-on demonstration of new technologies and devices
+      - Focused mainly on 4-H parents' and volunteers' needs and questions
+    pdf:
+      line: _Technology Petting Zoo_ adult session - Kansas 4-H Ambassador Training
+
+  - title: New Technologies and their Role in the Workplace
+    venue: guest lecture for K-State _New Media Technology (AGCOM 590)_ class
+    years: "2011"
+    items:
+      - Covered many upcoming technologies in media and elsewhere
+      - Gave class a better understanding of technology affecting their field
+    pdf:
+      venue: guest lecture, K-State AGCOM 590
+
+  - title: Using Technology Every Day, Everywhere
+    venue: at _KSRE Youth Development Program Focus Team Retreat_
+    years: "2011"
+    items:
+      - Discussed a variety of topics important for professional staff
+      - Gave many tips and tricks to use technology in staff's daily routine
+    pdf:
+      venue: KSRE Youth Development Program Focus Team Retreat
+
+  - title: Technology Petting Zoo
+    venue: at _Kansas 4-H Foundation's Friends of 4-H Day_
+    years: "2009"
+    items:
+      - Demonstrated new devices and websites to 4-H Foundation donors
+      - Answered questions from donors about how 4-H is using technology
+    pdf:
+      venue: Kansas 4-H Foundation's Friends of 4-H Day
+
+presentations:
+  - title: Computational Thinking in K-12 & the Future of Computer Science Education in Kansas
+    years: 2023 - 2025
+    sessions:
+      - venue: Ad Astra Technology Summit
+        years: "2023"
+      - venue: Kansas CTE Conference
+        years: 2024, 2025
+      - venue: Kansas MACE Conference
+        years: "2024"
+    pdf:
+      line: _Computational Thinking in K-12 & the Future of CS Education in Kansas_
+      items:
+        - Ad Astra Technology Summit (2023); Kansas CTE Conference (2024, 2025); Kansas MACE Conference (2024)
+
+  - title: K-State Online Course Development Institute
+    venue: Faculty Panelist
+    years: 2020, 2021, 2022, 2023
+    pdf:
+      line: K-State Online Course Development Institute - faculty panelist
+      years: 2020 - 2023
+
+  - title: NCWIT Aspirations in Computing Award Ceremony
+    venue: Faculty Panelist
+    years: "2022"
+    pdf:
+      line: NCWIT Aspirations in Computing Award Ceremony - faculty panelist
+
+  - title: K-State Computational Core
+    venue: at _Kansas Association for Career & Technical Education (K-ACTE) Conference_
+    years: "2020"
+    pdf:
+      venue: Kansas Association for Career & Technical Education Conference
+
+  - title: Future Learning in CS
+    venue: _Online Discussion with High Schools hosted by K-State Global Campus_
+    years: "2020"
+    pdf:
+      venue: online discussion with high schools, K-State Global Campus
+
+  - title: Building Creativity
+    venue: at _Kansas 4-H Youth Leadership Forum_
+    years: 2015 - 2016
+    items:
+      - Teach 4-H youth activities and ideas to help build their creativity
+    pdf:
+      venue: Kansas 4-H Youth Leadership Forum
+
+  - title: Effective Use of Social Media
+    venue: at _Kansas 4-H Ambassador Training_
+    years: "2015"
+    items:
+      - Shared social media tips and ideas with 4-H ambassadors
+      - Discussed topics such as online bullying and social media research
+    pdf:
+      venue: Kansas 4-H Ambassador Training
+
+  - title: Create Impressive Presentations with Impress.js
+    venue: at _National Extension Technology Conference (NETC)_
+    years: "2014"
+    items:
+      - Demonstrated the HTML and CSS based presentation framework used in my courses
+    pdf:
+      venue: National Extension Technology Conference
+
+  - title: Lessons Learned from Teaching
+    venue: at _National Extension Technology Conference (NETC)_
+    years: "2014"
+    items:
+      - Share tips and tricks for training sessions based on my experience teaching
+    pdf:
+      venue: National Extension Technology Conference
+
+  - title: Cool Computer Support Tools
+    venue: at _National Extension Technology Conference (NETC)_ (with others)
+    years: "2012"
+    items:
+      - Share tools used in our office for computer support and maintenance
+    pdf:
+      venue: National Extension Technology Conference (with others)
+
+  - title: Computer support roundtable session
+    venue: at _National Extension Technology Conference (NETC)_ (with others)
+    years: 2009 - 2012
+    items:
+      - Invite colleagues from other institutions to share advice and ideas
+      - Helped moderate discussion and coordinate session
+    pdf:
+      line: Computer support roundtable session - National Extension Technology Conference (with others)
+
+  - title: AJAX Based Web Form Creator and Database Host System
+    venue: _Senior Project Presentation_
+    years: "2008"
+    items:
+      - Presented information gained from reviewing existing papers
+      - Described and demonstrated how to use the system created
+      - Gave information on possible future work and improvement on project
+    pdf: false
+
+  - title: Implementing a Two-Phase Algorithm for Solving a Rubik's Cube
+    venue: _Honors Project Presentation_
+    years: "2008"
+    items:
+      - Described research on Rubik's cube algorithm found online
+      - Explained how I implemented that algorithm independently in Java
+      - Showed how completed algorithm was designed to be efficient and demonstrated its use
+    pdf: false

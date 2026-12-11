@@ -1,0 +1,14 @@
+{{- /* Talks from data/cv/talks.yaml. Emits Markdown (call as {{% cv/talks group="invited" %}} or group="presentations"). */ -}}
+{{- $cal := `<i class="fas fa-fw fa-calendar-alt"></i>` -}}
+{{- $links := slice (slice "video" "fa-video" "Video") (slice "slides" "fa-chalkboard-teacher" "Slides") -}}
+{{- range partial "cv/items" (dict "items" (index site.Data.cv.talks (.Get "group")) "out" "web") }}
+{{- $t := . }}
+**{{ .title | safeHTML }}**{{ with .venue }} {{ . | safeHTML }}{{ end }}<br>
+{{- with .sessions }}
+{{ range $i, $s := . }}{{ if $i }}{{ "  \n" }}{{ end }}{{ $s.venue | safeHTML }} {{ $cal | safeHTML }} {{ $s.years }}{{ end }}
+{{- else }}{{ $cal | safeHTML }} {{ .years }}{{ end }}
+{{- range $links }}{{ $l := . }}{{ with index $t (index $l 0) }} <br><i class="fas fa-fw {{ index $l 1 }}"></i> [{{ index $l 2 }}]({{ . }}){{ end }}{{ end }}
+{{ with .items }}
+{{ range . }}* {{ . | safeHTML }}
+{{ end }}{{ end }}
+{{ end }}
