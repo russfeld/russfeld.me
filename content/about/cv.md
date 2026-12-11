@@ -322,118 +322,15 @@ Submitted proposals that were not funded or are pending. Amounts are the K-State
 
 ## Invited Talks
 
-**Using Hugo and Other Free Tools to Develop Resources** at _Kansas OER Virtual Summit 2022_<br><i class="fas fa-fw fa-calendar-alt"></i> 2022 <br><i class="fas fa-fw fa-video"></i> [Video](/talks/oersummit2022/)
-
-**Computer Science in the Real World** at _K-State Have a Byte 2019_<br><i class="fas fa-fw fa-calendar-alt"></i> 2019 <br><i class="fas fa-fw fa-video"></i> [Video](/talks/haveabyte2019/)
-
-* Described new Computational Core Curriculum
-* Explained motivation behind course design
-* Encouraged audience to check out free demo
-
-**Computer Tear-Down Workshop** for _K-State ACM Women in Computing (ACM-W)_<br><i class="fas fa-fw fa-calendar-alt"></i> 2015 - 2016
-
-* Demonstrated how to disassemble and reassemble a computer
-* Describe how each part of the computer functions
-* Give tips on purchasing new equipment and safety
-
-**Creating Video Games using Scratch** at _K-State ACM & ACM-W Hour of Code_<br><i class="fas fa-fw fa-calendar-alt"></i> 2014
-
-**Exploring Computer Programming in Scratch** for _CHIEF STEM Club_ (with Nathan Bean)<br><i class="fas fa-fw fa-calendar-alt"></i> 2014
-
-**Technology Petting Zoo** adult session at _Kansas 4-H Ambassador Training_<br><i class="fas fa-fw fa-calendar-alt"></i> 2010 - 2014, 2016
-
-* Hands-on demonstration of new technologies and devices
-* Focused mainly on 4-H parents’ and volunteers’ needs and questions
-
-**Technology == Change** at _Marshall Co. KS Extension Council Board Meeting_<br><i class="fas fa-fw fa-calendar-alt"></i> 2015
-
-* Discuss the many links between technology and extension
-
-**New Technologies and their Role in the Workplace** guest lecture for K-State _New Media Technology (AGCOM 590)_ class<br><i class="fas fa-fw fa-calendar-alt"></i> 2011
-
-* Covered many upcoming technologies in media and elsewhere
-* Gave class a better understanding of technology affecting their field
-
-**Using Technology Every Day, Everywhere** at _KSRE Youth Development Program Focus Team Retreat_<br><i class="fas fa-fw fa-calendar-alt"></i> 2011
-
-* Discussed a variety of topics important for professional staff
-* Gave many tips and tricks to use technology in staff’s daily routine
-
-**Technology Petting Zoo** at _Kansas 4-H Foundation’s Friends of 4-H Day_<br><i class="fas fa-fw fa-calendar-alt"></i> 2009
-
-* Demonstrated new devices and websites to 4-H Foundation donors
-* Answered questions from donors about how 4-H is using technology
+{{% cv/talks group="invited" %}}
 
 ## Selected Presentations
 
-**Computational Thinking in K-12 & the Future of Computer Science Education in Kansas**<br>
-Ad Astra Technology Summit <i class="fas fa-fw fa-calendar-alt"></i> 2023  
-Kansas CTE Conference <i class="fas fa-fw fa-calendar-alt"></i> 2024, 2025  
-Kansas MACE Conference <i class="fas fa-fw fa-calendar-alt"></i> 2024
-
-**K-State Online Course Development Institute** Faculty Panelist <br><i class="fas fa-fw fa-calendar-alt"></i> 2020, 2021, 2022, 2023
-
-**NCWIT Aspirations in Computing Award Ceremony** Faculty Panelist <br><i class="fas fa-fw fa-calendar-alt"></i> 2022
-
-**K-State Computational Core** at _Kansas Association for Career & Technical Education (K-ACTE) Conference_<br><i class="fas fa-fw fa-calendar-alt"></i> 2020
-
-**Future Learning in CS** _Online Discussion with High Schools hosted by K-State Global Campus_<br><i class="fas fa-fw fa-calendar-alt"></i> 2020
-
-**Building Creativity** at _Kansas 4-H Youth Leadership Forum_<br><i class="fas fa-fw fa-calendar-alt"></i> 2015 - 2016
-
-* Teach 4-H youth activities and ideas to help build their creativity
-
-**Effective Use of Social Media** at _Kansas 4-H Ambassador Training_<br><i class="fas fa-fw fa-calendar-alt"></i> 2015
-
-* Shared social media tips and ideas with 4-H ambassadors
-* Discussed topics such as online bullying and social media research
-
-**Create Impressive Presentations with Impress.js** at _National Extension Technology Conference (NETC)_<br><i class="fas fa-fw fa-calendar-alt"></i> 2014
-
-* Demonstrated the HTML and CSS based presentation framework used in my courses
-
-**Lessons Learned from Teaching** at _National Extension Technology Conference (NETC)_<br><i class="fas fa-fw fa-calendar-alt"></i> 2014
-
-* Share tips and tricks for training sessions based on my experience teaching
-
-**Computer support roundtable session** _at National Extension Technology Conference (NETC)_ (with others)<br><i class="fas fa-fw fa-calendar-alt"></i> 2009 - 2012
-
-* Invite colleagues from other institutions to share advice and ideas
-* Helped moderate discussion and coordinate session
-
-**Cool Computer Support Tools** at _National Extension Technology Conference (NETC)_ (with others)<br><i class="fas fa-fw fa-calendar-alt"></i> 2012
-
-* Share tools used in our office for computer support and maintenance
-
-**AJAX Based Web Form Creator and Database Host System** _Senior Project Presentation_<br><i class="fas fa-fw fa-calendar-alt"></i> 2008
-
-* Presented information gained from reviewing existing papers
-* Described and demonstrated how to use the system created
-* Gave information on possible future work and improvement on project
-
-**Implementing a Two-Phase Algorithm for Solving a Rubik’s Cube** _Honors Project Presentation_<br><i class="fas fa-fw fa-calendar-alt"></i> 2008
-
-* Described research on Rubik’s cube algorithm found online
-* Explained how I implemented that algorithm independently in Java
-* Showed how completed algorithm was designed to be efficient and demonstrated its use
+{{% cv/talks group="presentations" %}}
 
 ## Professional Development
 
-### Society Memberships
-
-* [Association for Computing Machinery - Special Interest Group on Computer Science Education (ACM SIGCSE)](https://www.sigcse.org/)
-* [Computer Science Teachers Association (CSTA) - Kansas Chapter](https://kansas.csteachers.org/)
-* [American Society for Engineering Education (ASEE)](https://www.asee.org/)
-* National Extension Technology Community (NETC) - past member
-
-### Workshops & Trainings
-
-* [CRA Level Up Workshop](https://cra.org/level-up/) <i class="fas fa-fw fa-calendar-alt"></i> 2023
-* [K-State Teaching & Learning Center Professional Development Series](https://www.k-state.edu/tlc/faculty_gta_development/professionaldevelopmentseries/) <i class="fas fa-fw fa-calendar-alt"></i> 2021 - Present
-* ACM SIGCSE Technical Symposium <i class="fas fa-fw fa-calendar-alt"></i> 2015, 2018 - Present
-* Kansas State Cybersecurity Education Summit <i class="fas fa-fw fa-calendar-alt"></i> 2023
-* K-State SafeZone Training & Certification <i class="fas fa-fw fa-calendar-alt"></i> 2023
-* ALT+CS Lab Computer Science Education Reading Group (founder) <i class="fas fa-fw fa-calendar-alt"></i> 2023 - Present
+{{% cv/development %}}
 
 ## Service Activities
 

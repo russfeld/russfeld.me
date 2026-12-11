@@ -1,0 +1,43 @@
+# Professional development. Rendered on the CV by {{% cv/development %}} and in the PDF by \cvDevelopment
+# (layouts/about/single.cvdata.tex).
+# Entries: `title`, optional `url` (the website links the title; the PDF shows plain text) and, for workshops, `years`.
+# The PDF lists memberships in one paragraph, separated by semicolons. `pdf:` is a map of PDF-only
+# replacements (e.g. a shorter `title`); `web: false` / `pdf: false` hide an entry in that output.
+# In PDF text, " - " becomes an en dash.
+
+memberships:
+  - title: Association for Computing Machinery - Special Interest Group on Computer Science Education (ACM SIGCSE)
+    url: https://www.sigcse.org/
+    pdf:
+      title: ACM Special Interest Group on Computer Science Education (SIGCSE)
+
+  - title: Computer Science Teachers Association (CSTA) - Kansas Chapter
+    url: https://kansas.csteachers.org/
+
+  - title: American Society for Engineering Education (ASEE)
+    url: https://www.asee.org/
+
+  - title: National Extension Technology Community (NETC) - past member
+    pdf:
+      title: National Extension Technology Community (past member)
+
+workshops:
+  - title: ACM SIGCSE Technical Symposium
+    years: 2015, 2018 - Present
+
+  - title: K-State Teaching & Learning Center Professional Development Series
+    url: https://www.k-state.edu/tlc/faculty_gta_development/professionaldevelopmentseries/
+    years: 2021 - Present
+
+  - title: ALT+CS Lab Computer Science Education Reading Group (founder)
+    years: 2023 - Present
+
+  - title: CRA Level Up Workshop
+    url: https://cra.org/level-up/
+    years: "2023"
+
+  - title: Kansas State Cybersecurity Education Summit
+    years: "2023"
+
+  - title: K-State SafeZone Training & Certification
+    years: "2023"

@@ -37,6 +37,7 @@ budget_tokens: 2000
 - [2026-12-08] Don't `git rm --cached` / stage anything while the user's staged commit is pending on the current branch; leave new work unstaged until they commit.
 - [2026-12-11] Markdown-emitting shortcodes (`{{% %}}`): pipe text fields through `safeHTML`. Plain `{{ . }}` escapes `'` to `&#39;`, so Goldmark's typographer skips the smart quote ("department's" lost its &rsquo;).
 - [2026-12-11] No poppler/pdftotext in the rebuilt devcontainer and no sudo: extract PDF text for CV diffs with pdfjs-dist (`npm i pdfjs-dist` in the scratchpad, small getTextContent script).
+- [2026-12-11] Markdown hard breaks (two trailing spaces) get stripped when writing template files; emit them as a literal `{{ "  \n" }}` instead.
 
 ## Decision Log
 

@@ -33,6 +33,35 @@
 {{ end }}
 {{ end -}}
 }
+
+{{- /* Professional development (data/cv/development.yaml): memberships in one paragraph, workshops one per line */}}
+{{- $dev := site.Data.cv.development }}
+\newcommand{\cvDevelopment}{%
+\subsection{Society Memberships}
+{{ $m := slice }}{{ range partial "cv/items" (dict "items" $dev.memberships "out" "pdf") }}{{ $m = $m | append (replace (partial $tex .title) " - " " -- ") }}{{ end -}}
+{{ delimit $m "; " }}
+
+\subsection{Workshops \& Trainings}
+{{ range partial "cv/items" (dict "items" $dev.workshops "out" "pdf") -}}
+\oneline{ {{- replace (partial $tex .title) " - " " -- " -}} }{ {{- replace (partial $tex .years) " - " " -- " -}} }
+{{ end -}}
+}
+
+{{- /* Talks (data/cv/talks.yaml): one line per talk, `pdf.line` or "_title_ - pdf.venue"; bullets only from `pdf.items` */}}
+{{- range slice (slice "cvInvitedTalks" "invited") (slice "cvPresentations" "presentations") }}
+\newcommand{\{{ index . 0 }}}{%
+{{ range partial "cv/items" (dict "items" (index site.Data.cv.talks (index . 1)) "out" "pdf") -}}
+{{- $line := printf "_%s_" .title }}{{ with .pdf.venue }}{{ $line = printf "%s - %s" $line . }}{{ end }}{{ with .pdf.line }}{{ $line = . }}{{ end -}}
+\oneline{ {{- replace (partial $tex $line) " - " " -- " -}} }{ {{- replace (partial $tex .years) " - " " -- " -}} }
+{{ with .pdf.items -}}
+\begin{itemize}
+{{ range . }}  \item {{ replace (partial $tex .) " - " " -- " }}
+{{ end -}}
+\end{itemize}
+{{ end -}}
+{{ end -}}
+}
+{{ end }}
 {{ range slice (slice "cvGrants" "external") (slice "cvInternalGrants" "internal") (slice "cvProposals" "proposals") }}
 {{- $group := index . 1 }}
 \newcommand{\{{ index . 0 }}}{%
