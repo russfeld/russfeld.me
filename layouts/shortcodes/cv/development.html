@@ -1,0 +1,13 @@
+{{- /* Professional development from data/cv/development.yaml. Emits Markdown (call as {{% cv/development %}}) so headings get ids for the toc. */ -}}
+{{- $cal := `<i class="fas fa-fw fa-calendar-alt"></i>` -}}
+{{- $data := site.Data.cv.development }}
+### Society Memberships
+
+{{ range partial "cv/items" (dict "items" $data.memberships "out" "web") -}}
+* {{ partial "cv/web-title" . }}
+{{ end }}
+### Workshops & Trainings
+
+{{ range partial "cv/items" (dict "items" $data.workshops "out" "web") -}}
+* {{ partial "cv/web-title" . }} {{ $cal | safeHTML }} {{ .years }}
+{{ end }}

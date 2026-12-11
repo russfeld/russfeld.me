@@ -419,21 +419,7 @@ Kansas MACE Conference <i class="fas fa-fw fa-calendar-alt"></i> 2024
 
 ## Professional Development
 
-### Society Memberships
-
-* [Association for Computing Machinery - Special Interest Group on Computer Science Education (ACM SIGCSE)](https://www.sigcse.org/)
-* [Computer Science Teachers Association (CSTA) - Kansas Chapter](https://kansas.csteachers.org/)
-* [American Society for Engineering Education (ASEE)](https://www.asee.org/)
-* National Extension Technology Community (NETC) - past member
-
-### Workshops & Trainings
-
-* [CRA Level Up Workshop](https://cra.org/level-up/) <i class="fas fa-fw fa-calendar-alt"></i> 2023
-* [K-State Teaching & Learning Center Professional Development Series](https://www.k-state.edu/tlc/faculty_gta_development/professionaldevelopmentseries/) <i class="fas fa-fw fa-calendar-alt"></i> 2021 - Present
-* ACM SIGCSE Technical Symposium <i class="fas fa-fw fa-calendar-alt"></i> 2015, 2018 - Present
-* Kansas State Cybersecurity Education Summit <i class="fas fa-fw fa-calendar-alt"></i> 2023
-* K-State SafeZone Training & Certification <i class="fas fa-fw fa-calendar-alt"></i> 2023
-* ALT+CS Lab Computer Science Education Reading Group (founder) <i class="fas fa-fw fa-calendar-alt"></i> 2023 - Present
+{{% cv/development %}}
 
 ## Service Activities
 

@@ -1,0 +1,4 @@
+{{- /* An entry's title as Markdown, linked to its `url` if it has one. safeHTML so Goldmark's typographer sees raw quotes. */ -}}
+{{- $t := .title }}
+{{- with .url }}{{ $t = printf "[%s](%s)" $t . }}{{ end }}
+{{- return ($t | safeHTML) }}
