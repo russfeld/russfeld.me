@@ -156,3 +156,11 @@ description: chronological action log per session, consolidated weekly
 | 17:19 | Created layouts/shortcodes/cv/service.html | — | ~121 |
 | 17:19 | Edited layouts/about/single.cvdata.tex | modified Service() | ~163 |
 | 17:20 | Edited cv/README.md | 2→3 lines | ~56 |
+| 17:27 | Created data/cv/development.yaml | — | ~493 |
+| 17:27 | Created layouts/shortcodes/cv/development.html | — | ~154 |
+| 17:27 | Created layouts/partials/cv/web-title.html | — | ~64 |
+| 17:27 | Edited layouts/about/single.cvdata.tex | modified development() | ~187 |
+| 17:30 | Created data/cv/talks.yaml | — | ~2303 |
+| 17:30 | Created layouts/shortcodes/cv/talks.html | — | ~239 |
+| 17:31 | Created layouts/shortcodes/cv/talks.html | — | ~247 |
+| 17:31 | Edited layouts/about/single.cvdata.tex | modified Talks() | ~221 |

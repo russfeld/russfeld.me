@@ -1,13 +1,13 @@
 {
   "version": 1,
   "meta": {
-    "lastScanned": "2026-12-11T17:20:33.892Z",
-    "fileCount": 516,
+    "lastScanned": "2026-12-11T17:31:05.409Z",
+    "fileCount": 521,
     "hits": 0,
     "misses": 0,
-    "renderedHash": "947834ac8c4510d7b3d550533b9b91d870a6920ed5c3469adde560abf74cf46b",
-    "storeUpdatedAt": "2026-12-11T17:20:33.907Z",
-    "rootHash": "68b6a646157e48be"
+    "renderedHash": "a633e1bcdfeab09744d01ad756f983556fe543c57547b0c0ea681edc01f84b38",
+    "storeUpdatedAt": "2026-12-11T17:31:05.423Z",
+    "rootHash": "79aee9bb0c59187d"
   },
   "files": {
     ".devcontainer/compose.yml": {
@@ -4657,11 +4657,11 @@
     },
     "layouts/about/single.cvdata.tex": {
       "description": "",
-      "tokens": 764,
-      "hash": "7457f88bbc715b97",
-      "size": 2863,
-      "mtimeMs": 1797009593832.7053,
-      "updatedAt": "2026-12-11T17:19:53.906Z",
+      "tokens": 1147,
+      "hash": "b27b04f470703887",
+      "size": 4299,
+      "mtimeMs": 1797010265332.6458,
+      "updatedAt": "2026-12-11T17:31:05.409Z",
       "source": "hook"
     },
     "cv/README.md": {
@@ -4689,6 +4689,51 @@
       "size": 451,
       "mtimeMs": 1797009593613.1301,
       "updatedAt": "2026-12-11T17:19:53.701Z",
+      "source": "hook"
+    },
+    "data/cv/development.yaml": {
+      "description": "Professional development. Rendered on the CV by {{% cv/development %}} and in the PDF by \\cvDevelopm",
+      "tokens": 493,
+      "hash": "decbedce6b64559b",
+      "size": 1724,
+      "mtimeMs": 1797010066801.3967,
+      "updatedAt": "2026-12-11T17:27:46.913Z",
+      "source": "hook"
+    },
+    "layouts/shortcodes/cv/development.html": {
+      "description": "",
+      "tokens": 154,
+      "hash": "95a1a2776da660c6",
+      "size": 577,
+      "mtimeMs": 1797010067048.8296,
+      "updatedAt": "2026-12-11T17:27:47.123Z",
+      "source": "hook"
+    },
+    "layouts/partials/cv/web-title.html": {
+      "description": "",
+      "tokens": 64,
+      "hash": "76d2c8accc155328",
+      "size": 240,
+      "mtimeMs": 1797010067297.5981,
+      "updatedAt": "2026-12-11T17:27:47.398Z",
+      "source": "hook"
+    },
+    "data/cv/talks.yaml": {
+      "description": "Invited talks and selected presentations. Rendered on the CV by {{% cv/talks group=\"invited\" %}} /",
+      "tokens": 2303,
+      "hash": "434dab33b1cb27a8",
+      "size": 8059,
+      "mtimeMs": 1797010245984.8882,
+      "updatedAt": "2026-12-11T17:30:46.057Z",
+      "source": "hook"
+    },
+    "layouts/shortcodes/cv/talks.html": {
+      "description": "",
+      "tokens": 247,
+      "hash": "5657847be6cca878",
+      "size": 923,
+      "mtimeMs": 1797010265097.94,
+      "updatedAt": "2026-12-11T17:31:05.209Z",
       "source": "hook"
     }
   },
