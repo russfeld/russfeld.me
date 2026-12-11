@@ -1,0 +1,134 @@
+# Courses, as a list of CV subsections (groups). Rendered on the CV by {{% cv/courses %}} and in the PDF
+# by \cvCourses (layouts/about/single.cvdata.tex), each group as a course table.
+# Group: `title`, optional `note` (a sentence under the heading), `courses`.
+# Course: `code`, `title`, `years` (a string), optional `role` (a short note after the title),
+#   `textbook` (link, web only) and `description` (Markdown, shown on both: a sentence or two on the content).
+# `web: false` / `pdf: false` hide a course in that output; `pdf:` is a map of PDF-only replacements.
+# In PDF text, " - " becomes an en dash.
+
+- title: Undergraduate Courses - Kansas State University
+  courses:
+    - code: CIS 598
+      title: Computer Science Project
+      role: senior capstone; reworked course structure
+      years: 2022 - Present
+      textbook: https://textbooks.cs.ksu.edu/cis598/
+      description: Reworked the structure of the department's senior project course, improving student outcomes; students develop a project of their own and present it, with feedback on their presentations.
+
+    - code: CC 410
+      title: Advanced Programming
+      role: online
+      years: 2021 - Present
+      textbook: https://textbooks.cs.ksu.edu/cc410/
+
+    - code: CIS 527 / CC 510
+      title: Enterprise Systems Administration
+      role: developed; redesigned for online in 2018
+      years: 2014 - Present
+      textbook: https://textbooks.cs.ksu.edu/cis527/
+      description: Students build working Windows and Linux server systems on virtual machines and in the cloud, in networked environments modeled on industry, and learn to find solutions to problems with minimal guidance.
+
+    - code: CIS 526 / CC 515
+      title: Full Stack Web Development
+      role: co-taught with Dr. Nathan Bean in 2025
+      years: 2022 - 2023, 2025
+      textbook: https://textbooks.cs.ksu.edu/cis526/
+      description: Taught a web development course developed by a colleague, updating its organization and its implementation in [Codio](https://www.codio.com); added a new full-stack web application activity using Node and Vue.js in 2025.
+
+    - code: CC 520
+      title: Database Essentials
+      role: second half of course, Spring 2025
+      years: "2025"
+
+    - code: CC 110
+      title: Introduction to Computing
+      role: online
+      years: "2022"
+      textbook: https://textbooks.cs.ksu.edu/cs-zero/
+
+    - code: CC 310
+      title: Data Structures & Algorithms I
+      role: online
+      years: "2020"
+      textbook: https://textbooks.cs.ksu.edu/cc310/
+
+    - code: CC 210
+      title: Fundamental Computer Programming Concepts
+      role: online
+      years: "2019"
+      textbook: https://textbooks.cs.ksu.edu/cc210/
+
+    - code: CIS 115
+      title: Introduction to Computing Science
+      role: co-created; 24 sections of 30 - 50 students
+      years: 2013 - 2017, 2022
+      description: A broad overview of computing science for incoming students, covering programming basics, a survey of CS research topics, and the teamwork and communication skills needed in the field, with reflective blog writing and guest speakers from faculty, campus groups, and industry. Co-taught with Dr. William Hsu (2014), Dr. Nathan Bean (2016), and Emily Alfs-Votipka (2022).
+
+    - code: CIS 225
+      title: Personal Computer Systems Administration
+      role: developed
+      years: 2013 - 2016
+      description: A new course for information systems majors, based on my experience as a campus system administrator, with hands-on work in Windows and Linux, shell scripting, networking, user management, troubleshooting, and virtual machines; managed 2 undergraduate teaching assistants.
+
+    - code: CIS 595
+      title: Information Systems Internship
+      role: coordinated
+      years: 2014 - 2017
+      description: Students completing their required internship reported regularly on their goals and gave a final presentation to the department on the knowledge gained from the experience.
+
+    - code: CIS 190
+      title: Open House Committee
+      role: developed
+      years: 2014 - 2017
+      description: Student teams created displays for open house, building teamwork, creativity, and communication skills while sharing computer science with the public.
+
+    - code: DEN 301
+      title: Creative Problem Solving in Engineering
+      role: co-developed
+      years: "2017"
+      description: Co-created with another engineering faculty member for all engineering disciplines; explored decision-making in engineering and design, including neuroscience, bias, and reasoning, with student teams designing a learning experience for peers.
+
+    - code: CIS 690 / CC 515
+      title: Independent Studies
+      years: 2015, 2019, 2022 - 2023
+      description: Supervised CIS 690 projects building system administration and networking tools for CIS 225 and CIS 527 (2015, 2019); taught CC 515 as an independent study for students who needed it to graduate on time (2022, 2023).
+
+- title: Graduate Courses for K-12 Educators - Cyber Pipeline
+  note: Co-taught with Dr. Nathan Bean and Dr. Josh Weese; offered informally in Summer 2021 and 2022 before the formal launch in 2023.
+  courses:
+    - code: CC 710
+      title: Introduction to Computing for Educators
+      years: 2023 - Present
+      textbook: https://textbooks.cs.ksu.edu/cs-zero/
+
+    - code: CC 711
+      title: Computer Education Programming Fundamentals
+      years: 2023 - Present
+      textbook: https://textbooks.cs.ksu.edu/intro-python/
+
+    - code: CC 730
+      title: Computer Programming for Educators
+      years: 2023 - Present
+      textbook: https://textbooks.cs.ksu.edu/cc210/
+
+    - code: CC 750
+      title: Data Structures & Algorithms for Educators I
+      years: 2023 - Present
+      textbook: https://textbooks.cs.ksu.edu/cc310/
+
+- title: High School Curriculum Coordinated - Cyber Pipeline
+  courses:
+    - code: CC 110 HS
+      title: Introduction to Computing HS
+      years: 2023 - Present
+      textbook: https://textbooks.cs.ksu.edu/cs-zero/
+
+    - code: CC 111 HS
+      title: Elements of Computer Programming HS
+      years: 2023 - Present
+      textbook: https://textbooks.cs.ksu.edu/intro-python/
+
+    - code: CC 210 HS
+      title: Fundamental Computer Programming Concepts HS
+      years: 2020 - Present
+      textbook: https://textbooks.cs.ksu.edu/cc210/

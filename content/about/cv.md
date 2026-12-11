@@ -108,174 +108,13 @@ I created a curriculum for middle school students attending a summer STEM camp. 
 
 ## Teaching Activities
 
-#### [Class Materials Archive](https://archive.russfeld.me/)
+Course materials: [textbooks.cs.ksu.edu](https://textbooks.cs.ksu.edu/) (current) and [archive.russfeld.me](https://archive.russfeld.me/) (2013 - 2017)
 
-### CIS 598: Computer Science Project
-<i class="fas fa-fw fa-calendar-alt"></i> 2022 - Present  
-<i class="fas fa-fw fa-book"></i> [Textbook](https://textbooks.cs.ksu.edu/cis598/)
+{{% cv/courses %}}
 
-* Reworked structure of the department's senior project course
-* Improved student outcomes and helped students develop stellar projects
-* Provided feedback and suggestions for student presentations
+### Curriculum & Program Development
 
-### Cyber Pipeline Program
-<i class="fas fa-fw fa-calendar-alt"></i> 2021 - Present
-
-College Courses Co-Taught:  
-
-**CC 710: Introduction to Computing for Educators**   
-<i class="fas fa-fw fa-calendar-alt"></i> 2023 - Present  
-<i class="fas fa-fw fa-book"></i> [Textbook](https://textbooks.cs.ksu.edu/cs-zero/)  
-
-**CC 711: Computer Education Programming Fundamentals**  
-<i class="fas fa-fw fa-calendar-alt"></i> 2023 - Present  
-<i class="fas fa-fw fa-book"></i> [Textbook](https://textbooks.cs.ksu.edu/intro-python/)  
-
-**CC 730: Computer Programming for Educators**  
- <i class="fas fa-fw fa-calendar-alt"></i> 2023 - Present  
- <i class="fas fa-fw fa-book"></i> [Textbook](https://textbooks.cs.ksu.edu/cc210/)  
-
-**CC 750: Data Structures & Algorithms for Educators I**  
-<i class="fas fa-fw fa-calendar-alt"></i> 2023 - Present  
-<i class="fas fa-fw fa-book"></i> [Textbook](https://textbooks.cs.ksu.edu/cc310/)  
-
-* Developed and co-taught courses from the Computational Core program adapted for [K-12 Teacher Training](https://cs.ksu.edu/cyber-pipeline/teacher_support/) 
-* Supervise GTAs who support teachers both learning and teaching within the program
-* Informal courses taught in Summer 2021 and 2022 before formal launch in 2023.
-
-High School Courses Coordinated: 
-
-**CC 110: Introduction to Computing HS**  
-<i class="fas fa-fw fa-calendar-alt"></i> 2023 - Present   
-<i class="fas fa-fw fa-book"></i> [Textbook](https://textbooks.cs.ksu.edu/cs-zero/)  
-
-**CC 111: Elements of Computer Programming HS**  
- <i class="fas fa-fw fa-calendar-alt"></i> 2023 - Present   
- <i class="fas fa-fw fa-book"></i> [Textbook](https://textbooks.cs.ksu.edu/intro-python/)  
-
-**CC 210: Fundamental Computer Programming Concepts HS**  
-<i class="fas fa-fw fa-calendar-alt"></i> 2020 - Present   
-<i class="fas fa-fw fa-book"></i> [Textbook](https://textbooks.cs.ksu.edu/cc210/)  
-
-* Developed and coordinated courses from the Computational Core program adapted as [curriculum for high schools](https://cs.ksu.edu/cyber-pipeline/curriculum/)
-* Worked with teachers and GTAs to answer questions and support the program across the state
-* Worked to align the courses with relevant AP Computer Science exams
-
-### Computational Core Program
-<i class="fas fa-fw fa-calendar-alt"></i> 2018 - Present
-
-College Courses Taught: 
-
-**CC 110: Introduction to Computing**  
-<i class="fas fa-fw fa-calendar-alt"></i> 2022  
-<i class="fas fa-fw fa-book"></i> [Textbook](https://textbooks.cs.ksu.edu/cs-zero/)  
-
-**CC 210: Fundamental Computer Programming Concepts**  
-<i class="fas fa-fw fa-calendar-alt"></i> 2019  
- <i class="fas fa-fw fa-book"></i> [Textbook](https://textbooks.cs.ksu.edu/cc210/) 
-
-**CC 310: Data Structures & Algorithms I**  
-<i class="fas fa-fw fa-calendar-alt"></i> 2020  
-<i class="fas fa-fw fa-book"></i> [Textbook](https://textbooks.cs.ksu.edu/cc310/) 
-
-**CC 410: Advanced Programming**  
-<i class="fas fa-fw fa-calendar-alt"></i> 2021 - Present  
-<i class="fas fa-fw fa-book"></i> [Textbook](https://textbooks.cs.ksu.edu/cc410/)  
-
-**CC 520: Database Essentials**  
-<i class="fas fa-fw fa-calendar-alt"></i> 2025 (taught second half of course while Dr. Josh Weese was on leave)  
-
-* Led development of a new set of online courses in programming and software
-development for non-CS majors
-* Courses are offered online using state-of-the-art learning platforms
-such as [Codio](http://codio.com), [Piazza](http://piazza.com), [Ed Discussion](https://edstem.org/) and [Canvas](https://canvas.instructure.com/login/canvas)
-* Courses form the basis of an [online certificate in CS](https://cs.ksu.edu/academics/computational-core/) and [Integrated Computer Science](https://ksu.edu/ics) degree program
-* Many courses contain automated project assessments to increase scalability without additional faculty time
-
-### CIS 115: Introduction to Computing Science
-<i class="fas fa-fw fa-calendar-alt"></i> 2013 - 2017, 2022
-
-* Co-created and updated curriculum for this class with other faculty
-* Independently taught 24 sections of 30-50 students each over a span of 4 years
-* Co-taught with Dr. William Hsu (2014), Dr. Nathan Bean (2016), and Emily Alfs-Votipka (2022)
-* Created a CS Scholars section and a recurring industry panel for students
-* Hired and managed up to 12 undergraduate teaching assistants each semester and
-directed their work to grade student assignments and provide effective feedback
-* Student retention from freshman to sophomore year within the department has
-increased significantly after the introduction of this course
-* Consistently given very high “teacher effectiveness” rating from students (4.8+ / 5.0)
-* **Course contents and objectives:**
-  * Provide a broad overview of computing science to incoming students
-  * Cover the basics of computer programming skills
-  * Expose students to a wide variety of computer science research topics
-  * Introduce students to teamwork and communication skills needed in field
-  * Students write several blog articles to discuss and reflect on important topics
-  * Include many guest speakers from CS faculty, campus groups, and industry partners
-
-### CIS 225: Personal Computer Systems Administration
-<i class="fas fa-fw fa-calendar-alt"></i> 2013 - 2016
-
-* Developed this course as a new offering for information systems majors
-* Class curriculum based on my experience as a system administrator on campus
-* Hired and managed 2 undergraduate teaching assistants to assist with grading and
-helping students complete lab assignments.
-* Consistently given very high “teacher effectiveness” rating from students (4.8+ / 5.0)
-* **Course contents and objectives:**
-  * Give students experience working with Windows and Linux systems
-  * Introduce students to shell scripting, networking, user management,
-troubleshooting, and virtual machine software
-  * Provide hands-on experience working with many different technologies
-  * Prepare students to be competent in any IT field or related areas
-
-### CIS 526 / CC 515: Full Stack Web Development
-<i class="fas fa-fw fa-calendar-alt"></i> 2022 - 2023, 2025  
-<i class="fas fa-fw fa-book"></i> [Textbook](https://textbooks.cs.ksu.edu/cis526/)
-
-* Taught a web development class developed by a colleague
-* Made small organizational updates to the course materials
-* Updated implementation of course in [Codio](http://codio.com)
-* Co-taught with Dr. Nathan Bean in 2025 and developed a new full-stack web application activity using Node and Vue.js
-
-### CIS 527 / CC 510: Enterprise Systems Administration
-<i class="fas fa-fw fa-calendar-alt"></i> 2014 - 2017 (Traditional)  
-<i class="fas fa-fw fa-calendar-alt"></i> 2018 - Present (Online)  
-<i class="fas fa-fw fa-book"></i> [Textbook](https://textbooks.cs.ksu.edu/cis527/)
-
-* Developed this course as a new technical elective for all department majors
-* Curriculum based on my past experience and new cloud server technologies
-* Consistently given high “teacher effectiveness” rating from students (4.6+ / 5.0)
-* Redeveloped into an online course in 2018 with new modules added
-* **Course contents and objectives:**
-  * Students build working server systems using Windows and Linux virtual machines
-  * Increase students’ ability to search for problem solutions with minimal guidance
-  * Explore networked environments mimicking those used in industry
-  * Students gain experience working with cloud systems
-  * Expose students to virtual machine software and other IT tools and practices
-
-### CIS 595: Information Systems Internship
-<i class="fas fa-fw fa-calendar-alt"></i> 2014 - 2017
-
-* Coordinated this class for students completing their required internship
-* Students reported regularly on their goals and gave a final presentation to the department describing the knowledge gained from the experience
-
-### CIS 190: Open House Committee
-<i class="fas fa-fw fa-calendar-alt"></i> 2014 - 2017
-
-* Developed this course for students interested in presenting at open house
-* Student teams created displays for open house, building teamwork, creativity, and communication skills while sharing computer science with the public
-
-### DEN 301: Creative Problem Solving in Engineering
-<i class="fas fa-fw fa-calendar-alt"></i> 2017
-
-* Co-created new curriculum materials for this course for all engineering disciplines with
-another engineering faculty member
-* Explored decision-making in engineering and design, including neuroscience, bias, and reasoning, with student teams designing a learning experience for peers
-
-### Independent Studies
-<i class="fas fa-fw fa-calendar-alt"></i> 2015, 2019, 2022 - 2023
-
-* Supervised CIS 690 implementation projects, including system administration and networking tools for CIS 225 and CIS 527 (2015, 2019)
-* Taught CC 515 as an independent study for students who needed the course to graduate on time (2022, 2023)
+{{% cv/programs %}}
 
 ### Student Mentoring
 <i class="fas fa-fw fa-calendar-alt"></i> 2016 - Present  
@@ -285,13 +124,6 @@ another engineering faculty member
 * Advised 14 Integrated Computer Science (ICS) capstone projects (2023 - Present)
 * Served as customer and mentor for 13 CIS 641/642/643 software engineering team projects
 * Graduate mentoring: Joel Bland (M.S. project, autograder v2.0, with Dr. Josh Weese, 2022 - 2023), Friday James (Ph.D. research, with Dr. Josh Weese, 2024 - Present), and Joshua Barron (Ph.D. research on knowledge graphs and mastery learning, 2025 - Present)
-
-### Tea Time Office Hours  
-<i class="fas fa-fw fa-calendar-alt"></i> 2020 - Present
-
-* Host a weekly synchronous session with several other faculty and staff where students are invited to join and discuss anything going on in their lives
-* Invited several alumni and industry guests and panels to share information about industry and transitioning to professional life
-* The intent is to provide students a safe space and a forum to discuss issues unrelated to classwork
 
 ## Honors & Awards
 

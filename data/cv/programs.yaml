@@ -1,0 +1,36 @@
+# Curriculum & program development. Rendered on the CV by {{% cv/programs %}} and in the PDF by \cvPrograms
+# (layouts/about/single.cvdata.tex).
+# Each entry: `title`, `years` (a string), `items` (Markdown bullets, shown on both).
+# `web: false` / `pdf: false` hide an entry in that output; `pdf:` is a map of PDF-only replacements.
+# In PDF text, " - " becomes an en dash.
+
+- title: Computational Core Program
+  years: 2018 - Present
+  items:
+    - Led development of online courses in programming and software development for non-CS majors, forming the basis of the [online certificate in CS](https://cs.ksu.edu/academics/computational-core/) and the [Integrated Computer Science](https://ksu.edu/ics) degree
+    - Built automated project assessments so courses scale without additional faculty time; courses use Codio, Ed Discussion, and Canvas
+    - Chair of the department Computational Core Committee (2021 - Present)
+
+- title: Cyber Pipeline Program
+  years: 2021 - Present
+  items:
+    - Adapted Computational Core courses into graduate courses for [K-12 teacher training](https://cs.ksu.edu/cyber-pipeline/teacher_support/) and into [curriculum for high schools](https://cs.ksu.edu/cyber-pipeline/curriculum/), aligned with AP Computer Science exams
+    - More than 120 Kansas teachers have completed at least one course; supervise the GTAs who support teachers learning and teaching in the program
+    - Launched concurrent enrollment of CC 110, CC 111, and CC 210 at Manhattan High School (2024)
+
+- title: Online Textbooks
+  years: 2018 - Present
+  items:
+    - Develop and maintain the [Hugo theme](https://github.com/ksu-cs-textbooks/hugo-theme-relearn) and hosting for open online textbooks written by department faculty, supported by K-State Open/Alternative Textbook grants
+
+- title: Introductory Course Redesign (CIS 115)
+  years: 2013 - 2017
+  items:
+    - Co-created the course curriculum, including a CS Scholars section and a recurring industry panel; hired and managed up to 12 undergraduate teaching assistants each semester
+    - Freshman-to-sophomore retention within the department increased significantly after the course was introduced
+
+- title: Tea Time Office Hours
+  years: 2020 - Present
+  items:
+    - Co-host a weekly drop-in session with other faculty and staff where students can discuss anything going on in their lives, outside of classwork
+    - Invite alumni and industry guests and panels to share advice on the transition to professional life

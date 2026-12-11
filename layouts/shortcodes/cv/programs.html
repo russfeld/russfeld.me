@@ -1,0 +1,7 @@
+{{- /* Curriculum & program development from data/cv/programs.yaml. Emits Markdown (call as {{% cv/programs %}}). */ -}}
+{{- $cal := `<i class="fas fa-fw fa-calendar-alt"></i>` -}}
+{{- range partial "cv/items" (dict "items" site.Data.cv.programs "out" "web") }}
+**{{ .title | safeHTML }}** <br>{{ $cal | safeHTML }} {{ .years }}
+{{ with .items }}
+{{ range . }}* {{ . | safeHTML }}
+{{ end }}{{ end }}{{ end }}

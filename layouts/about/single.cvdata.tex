@@ -34,6 +34,36 @@
 {{ end -}}
 }
 
+{{- /* Courses (data/cv/courses.yaml): one course table per group; a description goes in a row under its course */}}
+\newcommand{\cvCourses}{%
+{{ range site.Data.cv.courses -}}
+\subsection{ {{- replace (partial $tex .title) " - " " -- " -}} }
+{{ with .note }}{{ replace (partial $tex .) " - " " -- " }}
+{{ end -}}
+\begin{courses}
+{{ range partial "cv/items" (dict "items" .courses "out" "pdf") -}}
+{{ partial $tex .code }} & {{ partial $tex .title }}{{ with .role }} ({{ replace (partial $tex .) " - " " -- " }}){{ end }} & {{ replace (partial $tex .years) " - " " -- " }} \\
+{{ with .description }}& \cvdesc{ {{- replace (partial $tex .) " - " " -- " -}} } \\[3pt]
+{{ end -}}
+{{ end -}}
+\end{courses}
+
+{{ end -}}
+}
+
+{{- /* Curriculum & program development (data/cv/programs.yaml) */}}
+\newcommand{\cvPrograms}{%
+{{ range partial "cv/items" (dict "items" site.Data.cv.programs "out" "pdf") -}}
+\entry{ {{- partial $tex .title -}} }{ {{- replace (partial $tex .years) " - " " -- " -}} }
+{{ with .items -}}
+\begin{itemize}
+{{ range . }}  \item {{ replace (partial $tex .) " - " " -- " }}
+{{ end -}}
+\end{itemize}
+{{ end }}
+{{ end -}}
+}
+
 {{- /* Professional development (data/cv/development.yaml): memberships in one paragraph, workshops one per line */}}
 {{- $dev := site.Data.cv.development }}
 \newcommand{\cvDevelopment}{%
