@@ -1,0 +1,15 @@
+{{- /* Courses from data/cv/courses.yaml. Emits Markdown (call as {{% cv/courses %}}) so headings get ids for the toc. */ -}}
+{{- $cal := `<i class="fas fa-fw fa-calendar-alt"></i>` -}}
+{{- $book := `<i class="fas fa-fw fa-book"></i>` -}}
+{{- range site.Data.cv.courses }}
+### {{ .title }}
+{{ with .note }}
+{{ . | safeHTML }}
+{{ end }}
+{{- range partial "cv/items" (dict "items" .courses "out" "web") }}
+**{{ .code }}: {{ .title | safeHTML }}**{{ with .role }} ({{ . | safeHTML }}){{ end }}<br>{{ $cal | safeHTML }} {{ .years }}
+{{- with .textbook }} <br>{{ $book | safeHTML }} [Textbook]({{ . }}){{ end }}
+{{ with .description }}
+{{ . | safeHTML }}
+{{ end }}{{ end }}
+{{- end }}

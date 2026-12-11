@@ -28,5 +28,9 @@
         "tex-live"
       ]
     }
-  ]
+  ],
+  "applied_observations": {
+    "f9b1160f-9496-41c0-81ac-3c95194709cd": true
+  },
+  "next_id": 4
 }

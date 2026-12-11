@@ -51,6 +51,8 @@
 \newenvironment{courses}
   {\vspace{-4pt}\xltabular{\linewidth}{@{}p{1.25in} X r@{}}}
   {\endxltabular\vspace{-6pt}}
+% course description: a row under its course, spanning the title and years columns
+\newcommand{\cvdesc}[1]{\multicolumn{2}{p{\dimexpr\linewidth-1.25in-2\tabcolsep\relax}@{}}{\small\itshape #1}}
 
 %----------------------------------------------------------------------------------------
 %	PUBLICATIONS
@@ -197,71 +199,10 @@ Ph.D.\ candidate researching computer science education for rural students and t
 
 Course materials: \href{https://textbooks.cs.ksu.edu}{textbooks.cs.ksu.edu} (current) and \href{https://archive.russfeld.me}{archive.russfeld.me} (2013 -- 2017)
 
-\subsection{Undergraduate Courses -- Kansas State University}
-\begin{courses}
-CIS 598   & Computer Science Project (senior capstone; reworked course structure)  & 2022 -- Present \\
-CC 410    & Advanced Programming (online)                                          & 2021 -- Present \\
-CIS 527 / CC 510 & Enterprise Systems Administration (developed; redesigned for online in 2018) & 2014 -- Present \\
-CIS 526 / CC 515 & Full Stack Web Development (co-taught with Dr.~Nathan Bean in 2025)  & 2022 -- 2023, 2025 \\
-CC 520    & Database Essentials (second half of course, Spring 2025)               & 2025 \\
-CC 110    & Introduction to Computing (online)                                     & 2022 \\
-CC 310    & Data Structures \& Algorithms I (online)                               & 2020 \\
-CC 210    & Fundamental Computer Programming Concepts (online)                     & 2019 \\
-CIS 115   & Introduction to Computing Science (co-created; 24 sections of 30 -- 50 students) & 2013 -- 2017, 2022 \\
-CIS 225   & Personal Computer Systems Administration (developed)                   & 2013 -- 2016 \\
-CIS 595   & Information Systems Internship (coordinated)                           & 2014 -- 2017 \\
-CIS 190   & Open House Committee (developed)                                       & 2014 -- 2017 \\
-DEN 301   & Creative Problem Solving in Engineering (co-developed)                 & 2017 \\
-CIS 690 / CC 515 & Independent Studies                                             & 2015, 2019, 2022 -- 2023 \\
-\end{courses}
-
-\subsection{Graduate Courses for K-12 Educators -- Cyber Pipeline}
-Co-taught with Dr.~Nathan Bean and Dr.~Josh Weese; offered informally in Summer 2021 and 2022 before the formal launch in 2023.
-\begin{courses}
-CC 710 & Introduction to Computing for Educators            & 2023 -- Present \\
-CC 711 & Computer Education Programming Fundamentals        & 2023 -- Present \\
-CC 730 & Computer Programming for Educators                 & 2023 -- Present \\
-CC 750 & Data Structures \& Algorithms for Educators I      & 2023 -- Present \\
-\end{courses}
-
-\subsection{High School Curriculum Coordinated -- Cyber Pipeline}
-\begin{courses}
-CC 110 HS & Introduction to Computing HS                        & 2023 -- Present \\
-CC 111 HS & Elements of Computer Programming HS                 & 2023 -- Present \\
-CC 210 HS & Fundamental Computer Programming Concepts HS        & 2020 -- Present \\
-\end{courses}
+\cvCourses
 
 \subsection{Curriculum \& Program Development}
-
-\entry{Computational Core Program}{2018 -- Present}
-\begin{itemize}
-  \item Led development of online courses in programming and software development for non-CS majors, forming the basis of the online certificate in CS and the Integrated Computer Science degree
-  \item Built automated project assessments so courses scale without additional faculty time; courses use Codio, Ed Discussion, and Canvas
-  \item Chair of the department Computational Core Committee (2021 -- Present)
-\end{itemize}
-
-\entry{Cyber Pipeline Program}{2021 -- Present}
-\begin{itemize}
-  \item Adapted Computational Core courses into graduate courses for K-12 teacher training and into curriculum for high schools, aligned with AP Computer Science exams
-  \item More than 120 Kansas teachers have completed at least one course; supervise the GTAs who support teachers learning and teaching in the program
-  \item Launched concurrent enrollment of CC 110, CC 111, and CC 210 at Manhattan High School (2024)
-\end{itemize}
-
-\entry{Online Textbooks}{2018 -- Present}
-\begin{itemize}
-  \item Develop and maintain the \href{https://github.com/ksu-cs-textbooks/hugo-theme-relearn}{Hugo theme} and hosting for open online textbooks written by department faculty, supported by K-State Open/Alternative Textbook grants
-\end{itemize}
-
-\entry{Introductory Course Redesign (CIS 115)}{2013 -- 2017}
-\begin{itemize}
-  \item Co-created the course curriculum, including a CS Scholars section and a recurring industry panel; hired and managed up to 12 undergraduate teaching assistants each semester
-  \item Freshman-to-sophomore retention within the department increased significantly after the course was introduced
-\end{itemize}
-
-\entry{Tea Time Office Hours}{2020 -- Present}
-\begin{itemize}
-  \item Co-host a weekly drop-in session where students can discuss anything going on in their lives, with occasional alumni and industry guests
-\end{itemize}
+\cvPrograms
 
 \subsection{Student Mentoring}
 \begin{itemize}

@@ -1,13 +1,13 @@
 {
   "version": 1,
   "meta": {
-    "lastScanned": "2026-12-11T17:31:05.409Z",
-    "fileCount": 521,
+    "lastScanned": "2026-12-11T17:48:04.420Z",
+    "fileCount": 526,
     "hits": 0,
     "misses": 0,
-    "renderedHash": "a633e1bcdfeab09744d01ad756f983556fe543c57547b0c0ea681edc01f84b38",
-    "storeUpdatedAt": "2026-12-11T17:31:05.423Z",
-    "rootHash": "79aee9bb0c59187d"
+    "renderedHash": "ee6010b6443bffcb0382fcc922e29224fcdb8b1c1f4ceb5bb2e50971011bdc6f",
+    "storeUpdatedAt": "2026-12-11T17:48:04.435Z",
+    "rootHash": "a313a800e6ad7deb"
   },
   "files": {
     ".devcontainer/compose.yml": {
@@ -4657,11 +4657,11 @@
     },
     "layouts/about/single.cvdata.tex": {
       "description": "",
-      "tokens": 1147,
-      "hash": "b27b04f470703887",
-      "size": 4299,
-      "mtimeMs": 1797010265332.6458,
-      "updatedAt": "2026-12-11T17:31:05.409Z",
+      "tokens": 1450,
+      "hash": "d6f75ad14a8c50f8",
+      "size": 5435,
+      "mtimeMs": 1797011284346.564,
+      "updatedAt": "2026-12-11T17:48:04.420Z",
       "source": "hook"
     },
     "cv/README.md": {
@@ -4734,6 +4734,51 @@
       "size": 923,
       "mtimeMs": 1797010265097.94,
       "updatedAt": "2026-12-11T17:31:05.209Z",
+      "source": "hook"
+    },
+    "data/cv/courses.yaml": {
+      "description": "Courses, as a list of CV subsections (groups). Rendered on the CV by {{% cv/courses %}} and in the P",
+      "tokens": 1810,
+      "hash": "6de9835cada75f55",
+      "size": 6333,
+      "mtimeMs": 1797011264596.7874,
+      "updatedAt": "2026-12-11T17:47:44.720Z",
+      "source": "hook"
+    },
+    "data/cv/programs.yaml": {
+      "description": "Curriculum & program development. Rendered on the CV by {{% cv/programs %}} and in the PDF by \\cvPro",
+      "tokens": 710,
+      "hash": "bbfe2db1332167c1",
+      "size": 2485,
+      "mtimeMs": 1797011264835.4666,
+      "updatedAt": "2026-12-11T17:47:44.912Z",
+      "source": "hook"
+    },
+    "layouts/partials/cv/tex.html": {
+      "description": "",
+      "tokens": 355,
+      "hash": "ade0c5b892537051",
+      "size": 1330,
+      "mtimeMs": 1797011283629.9304,
+      "updatedAt": "2026-12-11T17:48:03.714Z",
+      "source": "hook"
+    },
+    "layouts/shortcodes/cv/courses.html": {
+      "description": "",
+      "tokens": 182,
+      "hash": "84d87a144f7203f1",
+      "size": 680,
+      "mtimeMs": 1797011283930.9182,
+      "updatedAt": "2026-12-11T17:48:04.034Z",
+      "source": "hook"
+    },
+    "layouts/shortcodes/cv/programs.html": {
+      "description": "",
+      "tokens": 110,
+      "hash": "1ac3385114cda584",
+      "size": 409,
+      "mtimeMs": 1797011284153.5657,
+      "updatedAt": "2026-12-11T17:48:04.225Z",
       "source": "hook"
     }
   },
