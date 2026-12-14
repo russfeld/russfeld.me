@@ -219,3 +219,10 @@
         - Presented lessons about computer science and high-performance computing to middle and high school girls
       pdf:
         title: KAWSE GROW & EXCITE Outreach Programs
+
+    - title: PrepareCS Regional Workshop
+      years: "2026"
+      items:
+        - Presented CS materials and lessons to K-12 teachers at Google-funded event
+      pdf:
+        title: PrepareCS Regional Workshop - presented CS materials to K-12 teachers

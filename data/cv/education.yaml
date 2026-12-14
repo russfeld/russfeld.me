@@ -12,26 +12,26 @@
 
 - degree: Ph.D. Computer Science
   school: Kansas State University
-  school_url: https://ksu.edu
+  school_url: https://www.ksu.edu
   location: Manhattan, KS
   date: Expected 2027
   gpa: 4.0/4.0
   advisors:
-    - name: Dr. Nathan Bean
+    - name: Dr. Nathan H. Bean
       url: https://www.nathanhbean.com/
-    - name: Dr. Joshua Weese
+    - name: Dr. Joshua Levi Weese
       url: https://weeser.net
   works:
     - label: Research Proficiency Exam
       title: Examining Rural Identity in Middle and High School CS Students
       term: Fall 2024
-  summary: My Ph.D. research includes analyzing the quality and effectiveness of our online Computer Science courses as well as our K-12 teacher training program and curriculum focused on rural schools.
+  summary: My Ph.D. research involves analyzing student privacy preferences relating to a multimodal learning analytics platform under development.
   pdf:
-    summary: Research on the quality and effectiveness of online CS courses and of K-12 teacher training and curriculum for rural schools
+    summary: Research on student privacy preferences relating to a multimodal learning analytics platform
 
 - degree: M.S. Computer Science
   school: Kansas State University
-  school_url: https://ksu.edu
+  school_url: https://www.ksu.edu
   location: Manhattan, KS
   date: May 2018
   gpa: 4.0/4.0
@@ -48,7 +48,7 @@
 
 - degree: B.S. Computer Science
   school: Kansas State University
-  school_url: https://ksu.edu
+  school_url: https://www.ksu.edu
   location: Manhattan, KS
   date: December 2008
   gpa: 3.867/4.0
