@@ -90,6 +90,16 @@
   pi: David Allen
   description: Funding to develop an interdisciplinary undergraduate certificate in Computer Science Education by adapting existing Computational Core courses (CC 110, CC 111, CC 210) and developing new courses in Education (EDCI 365, EDCI 368, EDCI 369).
 
+- slug: dg-graduate-cs-courses
+  type: internal
+  title: Graduate Computer Science Courses for Educators
+  amount: "$45,500"
+  agency: K-State Global Campus Development Fund
+  years: 2023 - 2024
+  role: Co-PI
+  pi: Scott DeLoach
+  description: Funding to develop graduate courses in Computer Science Education (CC 710, CC 711, CC 730, CC 750, CC 755) based on existing courses and build a graduate certificate program in Computer Science Education.
+
 - slug: sif-building-the-pipeline
   type: internal
   title: "Building the Pipeline: Computer Science Teacher Education for a Cyber Land Grant"
