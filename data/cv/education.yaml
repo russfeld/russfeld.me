@@ -1,0 +1,68 @@
+# Degrees, newest first. Rendered on the CV by {{% cv/education %}} and in the PDF by \cvEducation
+# (layouts/about/single.cvdata.tex).
+# Each degree:
+#   degree, school, school_url (web only), location (web only), date, gpa
+#   distinction  optional (e.g. Magna Cum Laude)
+#   advisors     list of {name, url}; the label is "Major Professor" or "Co-Major Professors"
+#                (names are linked on the web only)
+#   honors       Markdown lines (web: one per line; PDF: one bullet, joined with "; ")
+#   works        list of {label, title, url, term}: thesis, projects, exams (PDF links only http(s) urls)
+#   summary      Markdown paragraph about the research (web); the PDF shows it as a bullet
+# `pdf:` is a map of PDF-only replacements (an empty `summary` hides it in the PDF).
+
+- degree: Ph.D. Computer Science
+  school: Kansas State University
+  school_url: https://ksu.edu
+  location: Manhattan, KS
+  date: Expected 2027
+  gpa: 4.0/4.0
+  advisors:
+    - name: Dr. Nathan Bean
+      url: https://www.nathanhbean.com/
+    - name: Dr. Joshua Weese
+      url: https://weeser.net
+  works:
+    - label: Research Proficiency Exam
+      title: Examining Rural Identity in Middle and High School CS Students
+      term: Fall 2024
+  summary: My Ph.D. research includes analyzing the quality and effectiveness of our online Computer Science courses as well as our K-12 teacher training program and curriculum focused on rural schools.
+  pdf:
+    summary: Research on the quality and effectiveness of online CS courses and of K-12 teacher training and curriculum for rural schools
+
+- degree: M.S. Computer Science
+  school: Kansas State University
+  school_url: https://ksu.edu
+  location: Manhattan, KS
+  date: May 2018
+  gpa: 4.0/4.0
+  advisors:
+    - name: Dr. Daniel Andresen
+      url: https://cs.ksu.edu/~dan
+  works:
+    - label: Thesis
+      title: "Mission to Mars: A Computer Science Curriculum for Middle School STEM Camps"
+      url: http://hdl.handle.net/2097/38864
+  summary: I created a curriculum for middle school students attending a summer STEM camp. My research involved analyzing the curriculum's learning objectives aligned with common computational thinking skills and the curriculum's effect on student self-efficacy in those computational thinking skills.
+  pdf:
+    summary: ""
+
+- degree: B.S. Computer Science
+  school: Kansas State University
+  school_url: https://ksu.edu
+  location: Manhattan, KS
+  date: December 2008
+  gpa: 3.867/4.0
+  distinction: Magna Cum Laude
+  honors:
+    - Completed College of Engineering Honors Program
+    - Member of Kansas Gamma Chapter of the [Tau Beta Pi](https://www.tbp.org/) Engineering Honor Society
+  works:
+    - label: Honors Project
+      title: Implementing a Two-Phase Algorithm for Solving a Rubik's Cube
+      url: /projects/rubiks
+    - label: Senior Project
+      title: AJAX Based Web Form Creator and Database Host System
+  pdf:
+    honors:
+      - College of Engineering Honors Program
+      - Kansas Gamma Chapter of Tau Beta Pi Engineering Honor Society

@@ -34,6 +34,32 @@
 {{ end -}}
 }
 
+{{- /* Education (data/cv/education.yaml): bullets are honors (one line), works, then the summary */}}
+\newcommand{\cvEducation}{%
+{{ range partial "cv/items" (dict "items" site.Data.cv.education "out" "pdf") -}}
+\entry{ {{- partial $tex .degree }} -- {{ partial $tex .school -}} }{ {{- partial $tex .date -}} }
+{{- $left := "" }}
+{{- with .advisors }}{{ $names := slice }}{{ range . }}{{ $names = $names | append .name }}{{ end }}{{ $left = printf "%s: %s" (cond (gt (len .) 1) "Co-Major Professors" "Major Professor") (delimit $names " and ") }}{{ end }}
+{{- with .distinction }}{{ $left = . }}{{ end }}
+\where{ {{- partial $tex $left }} \hfill GPA: {{ partial $tex .gpa -}} }
+{{- $items := slice }}
+{{- with .honors }}{{ $items = $items | append (partial $tex (delimit . "; ")) }}{{ end }}
+{{- range .works }}
+  {{- $t := partial $tex .title }}{{ if hasPrefix (.url | default "") "http" }}{{ $t = printf `\href{%s}{%s}` (replace (replace .url "#" `\#`) "%" `\%`) $t }}{{ end }}
+  {{- $l := printf `%s: \textit{%s}` (partial $tex .label) $t }}{{ with .term }}{{ $l = printf "%s (%s)" $l (partial $tex .) }}{{ end }}
+  {{- $items = $items | append $l }}
+{{- end }}
+{{- with .summary }}{{ $items = $items | append (partial $tex .) }}{{ end }}
+{{- with $items }}
+\begin{itemize}
+{{ range . }}  \item {{ . }}
+{{ end -}}
+\end{itemize}
+{{- end }}
+
+{{ end -}}
+}
+
 {{- /* Courses (data/cv/courses.yaml): one course table per group; a description goes in a row under its course */}}
 \newcommand{\cvCourses}{%
 {{ range site.Data.cv.courses -}}
@@ -50,6 +76,18 @@
 
 {{ end -}}
 }
+
+{{- /* Student mentoring (data/cv/mentoring.yaml); the projects link becomes a last bullet with the absolute URL */}}
+{{- with site.Data.cv.mentoring }}
+\newcommand{\cvMentoring}{%
+\begin{itemize}
+{{ range .items }}  \item {{ replace (partial $tex .) " - " " -- " }}
+{{ end -}}
+{{ with .projects }}{{ $u := absURL . }}  \item Full list of projects: \href{ {{- $u -}} }{ {{- partial $tex (strings.TrimSuffix "/" (replaceRE `^https?://` "" $u)) -}} }
+{{ end -}}
+\end{itemize}
+}
+{{- end }}
 
 {{- /* Curriculum & program development (data/cv/programs.yaml) */}}
 \newcommand{\cvPrograms}{%
